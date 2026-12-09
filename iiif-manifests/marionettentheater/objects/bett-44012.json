@@ -1,0 +1,353 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Bett (SKKG 44012)"
+    ],
+    "en": [
+      "Bed (SKKG 44012)"
+    ]
+  },
+  "summary": {
+    "de": [
+      "3D-Modell «Bett» aus dem GLAMhack-2026-Projekt «Marionette Theatre, back in 3D», einem Papiertheater im Browser nach der SKKG-Sammlung. Die Scene stellt das Modell auf den Ursprung, mit Kamera und Licht."
+    ],
+    "en": [
+      "3D model «Bed» from the GLAMhack 2026 project «Marionette Theatre, back in 3D», a paper theatre in the browser built from the SKKG collection. The Scene stands the model on the origin, with a camera and lights."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/bett-44012.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 267,
+      "height": 400
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Objekt"
+        ],
+        "en": [
+          "Object"
+        ]
+      },
+      "value": {
+        "de": [
+          "Bett"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Inventarnummer"
+        ],
+        "en": [
+          "Inventory number"
+        ]
+      },
+      "value": {
+        "none": [
+          "44012"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Sammlung"
+        ],
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "de": [
+          "Stiftung für Kunst, Kultur und Geschichte (SKKG), Winterthur"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Modellgrösse (B × H × T)"
+        ],
+        "en": [
+          "Model size (w × h × d)"
+        ]
+      },
+      "value": {
+        "de": [
+          "35,7 × 24,6 × 19,5 cm (Einheiten der GLB-Datei als Meter gelesen)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Herstellung des 3D-Modells"
+        ],
+        "en": [
+          "Making of the 3D model"
+        ]
+      },
+      "value": {
+        "de": [
+          "Aus ein bis zwei Fotos der SKKG-Sammlung mit Blender-Skripten und Bildverarbeitung (Python, OpenCV) als texturiertes 3D-Modell nachgebaut. Seiten, die auf keinem Foto zu sehen sind, sind plausibel ergänzt, nicht dokumentiert; feines Relief ist meist Textur, nicht Geometrie."
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Projekt"
+        ],
+        "en": [
+          "Project"
+        ]
+      },
+      "value": {
+        "de": [
+          "GLAMhack 2026, «Marionette Theatre, back in 3D»"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlage: SKKG, digitale Sammlung, Inv. 44012 (Foto CC0). 3D-Modell: Rita Gautschy, GLAMhack 2026 (CC0)."
+      ],
+      "en": [
+        "Original: SKKG digital collection, inv. 44012 (photo CC0). 3D model: Rita Gautschy, GLAMhack 2026 (CC0)."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://digital.skkg.ch/de/intro/skkg%3Aobject%2Fe338e1da-faf7-4b55-ace9-e6687bc5a0e5",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Objekt in der SKKG-Sammlung"
+        ],
+        "en": [
+          "Object in the SKKG collection"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Bett mit Kamera und Licht"
+        ],
+        "en": [
+          "Bed with camera and lights"
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Bett"
+                ],
+                "en": [
+                  "Bed"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/model/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Bett_44012.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Bett"
+                    ],
+                    "en": [
+                      "Bed"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": -6e-05,
+                    "y": 0.0,
+                    "z": 2e-05
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Ansicht von vorne rechts"
+                  ],
+                  "en": [
+                    "Three-quarter view from the front right"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.1232,
+                  "z": 0.0
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.2168,
+                    "y": 0.316,
+                    "z": 0.4818
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/light-ambient",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/light/ambient",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Weiches Raumlicht"
+                  ],
+                  "en": [
+                    "Soft ambient light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/light-key",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/light/key",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Warmes Führungslicht von rechts oben"
+                  ],
+                  "en": [
+                    "Warm key light from upper right"
+                  ]
+                },
+                "color": "#FFF4E0",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 1.0,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/model",
+                  "type": "Annotation"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1/anno/light-key/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.7131,
+                    "y": 1.1928,
+                    "z": 0.8557
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

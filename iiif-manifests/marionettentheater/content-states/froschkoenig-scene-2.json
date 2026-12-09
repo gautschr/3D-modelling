@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/content-states/froschkoenig-scene-2.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Der Froschkönig – Szene 2: Im Schloss"
+    ],
+    "en": [
+      "Der Froschkönig – scene 2: Im Schloss"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig/scene/2",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}

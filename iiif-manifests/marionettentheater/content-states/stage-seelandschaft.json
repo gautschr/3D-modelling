@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/content-states/stage-seelandschaft.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Theaterbühne – Hintergrund «Seelandschaft»"
+    ],
+    "en": [
+      "Paper theatre stage – backdrop «Lake landscape»"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1/scene/4",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}

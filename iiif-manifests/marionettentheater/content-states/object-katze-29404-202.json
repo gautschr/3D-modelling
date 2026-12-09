@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/content-states/object-katze-29404-202.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Katze (SKKG 29404.202)"
+    ],
+    "en": [
+      "Cat «Villa Poupée» (SKKG 29404.202)"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/katze-29404-202/scene/1",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/katze-29404-202.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}

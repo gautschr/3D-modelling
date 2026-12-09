@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/content-states/faust-scene-1.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Faust – Szene 1: Akt 1"
+    ],
+    "en": [
+      "Faust – scene 1: Akt 1"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust/scene/1",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}

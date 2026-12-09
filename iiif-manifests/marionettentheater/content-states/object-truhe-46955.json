@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/content-states/object-truhe-46955.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Truhe (SKKG 46955)"
+    ],
+    "en": [
+      "Chest (SKKG 46955)"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/truhe-46955/scene/1",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/truhe-46955.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}

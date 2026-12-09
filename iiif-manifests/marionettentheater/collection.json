@@ -1,0 +1,356 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/collection.json",
+  "type": "Collection",
+  "label": {
+    "de": [
+      "Marionettentheater – GLAMhack 2026"
+    ],
+    "en": [
+      "Puppet theatre – GLAMhack 2026"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Alle IIIF-3D-Manifeste des Projekts «Marionette Theatre, back in 3D»: die Stücke, die Theaterbühne mit ihren Hintergründen, die Requisiten und die Marionette."
+    ],
+    "en": [
+      "All IIIF 3D manifests of the project «Marionette Theatre, back in 3D»: the plays, the paper theatre stage with its backdrops, the stage objects and the marionette."
+    ]
+  },
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle: Katja Rempel, Kai Jauslin, Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models: Katja Rempel, Kai Jauslin, Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/donroeschen.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Donröschen – Marionettentheater"
+        ],
+        "en": [
+          "Donröschen – puppet theatre"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Faust – Marionettentheater"
+        ],
+        "en": [
+          "Faust – puppet theatre"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Der Froschkönig – Marionettentheater"
+        ],
+        "en": [
+          "Der Froschkönig – puppet theatre"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/play-froschkoenig.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 254
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Theaterbühne (SKKG 30717.1)"
+        ],
+        "en": [
+          "Paper theatre stage (SKKG 30717.1)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/theaterbuehne-30717-1.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 328
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/becher-48468-21.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Becher (SKKG 48468.21)"
+        ],
+        "en": [
+          "Cup (SKKG 48468.21)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/becher-48468-21.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 267,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/bett-44012.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Bett (SKKG 44012)"
+        ],
+        "en": [
+          "Bed (SKKG 44012)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/bett-44012.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 267,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/hund-38872-24.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Hund (SKKG 38872.24)"
+        ],
+        "en": [
+          "Nativity figure: dog (SKKG 38872.24)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/hund-38872-24.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 267
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/katze-29404-202.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Katze (SKKG 29404.202)"
+        ],
+        "en": [
+          "Cat «Villa Poupée» (SKKG 29404.202)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/katze-29404-202.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 267
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/kugel-38896-3.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Kugel (SKKG 38896.3)"
+        ],
+        "en": [
+          "Cannonball (SKKG 38896.3)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/kugel-38896-3.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 266
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/laterne.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Laterne (KI-Erfindung)"
+        ],
+        "en": [
+          "Lantern (AI invention)"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/stuhl-25210-6.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Stuhl (SKKG 25210.6)"
+        ],
+        "en": [
+          "Chair (SKKG 25210.6)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/stuhl-25210-6.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 267,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/truhe-46955.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Truhe (SKKG 46955)"
+        ],
+        "en": [
+          "Chest (SKKG 46955)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/truhe-46955.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 267
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/brunnen.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Brunnen (KI-Erfindung)"
+        ],
+        "en": [
+          "Fountain (AI invention)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/brunnen.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 357,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/frosch-49790.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Frosch (SKKG 49790)"
+        ],
+        "en": [
+          "Pair of animal figures: frog (SKKG 49790)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/frosch-49790.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 400,
+          "height": 267
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Froschkönig (KI-Erfindung)"
+        ],
+        "en": [
+          "Frog King (AI invention)"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Marionettenpuppe (SKKG 46154)"
+        ],
+        "en": [
+          "Marionette (SKKG 46154)"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/marionette.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "width": 266,
+          "height": 400
+        }
+      ]
+    }
+  ]
+}

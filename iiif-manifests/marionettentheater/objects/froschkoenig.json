@@ -1,0 +1,329 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Froschkönig (KI-Erfindung)"
+    ],
+    "en": [
+      "Frog King (AI invention)"
+    ]
+  },
+  "summary": {
+    "de": [
+      "3D-Modell «Froschkönig» aus dem GLAMhack-2026-Projekt «Marionette Theatre, back in 3D», einem Papiertheater im Browser nach der SKKG-Sammlung. Die Scene stellt das Modell auf den Ursprung, mit Kamera und Licht."
+    ],
+    "en": [
+      "3D model «Frog King» from the GLAMhack 2026 project «Marionette Theatre, back in 3D», a paper theatre in the browser built from the SKKG collection. The Scene stands the model on the origin, with a camera and lights."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Objekt"
+        ],
+        "en": [
+          "Object"
+        ]
+      },
+      "value": {
+        "de": [
+          "Froschkönig – mit KI ausgedacht, ohne Vorlage in der SKKG-Sammlung"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Modellgrösse (B × H × T)"
+        ],
+        "en": [
+          "Model size (w × h × d)"
+        ]
+      },
+      "value": {
+        "de": [
+          "3,5 × 4,5 × 0,8 cm (Einheiten der GLB-Datei als Meter gelesen)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Herstellung des 3D-Modells"
+        ],
+        "en": [
+          "Making of the 3D model"
+        ]
+      },
+      "value": {
+        "de": [
+          "Ohne Vorlage mit KI-Unterstützung entworfen und in Blender modelliert."
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Massstab im Theater"
+        ],
+        "en": [
+          "Scale on the stage"
+        ]
+      },
+      "value": {
+        "de": [
+          "1 : 0,167"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Projekt"
+        ],
+        "en": [
+          "Project"
+        ]
+      },
+      "value": {
+        "de": [
+          "GLAMhack 2026, «Marionette Theatre, back in 3D»"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "3D-Modell: Rita Gautschy, GLAMhack 2026 (CC0)."
+      ],
+      "en": [
+        "3D model: Rita Gautschy, GLAMhack 2026 (CC0)."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://hack.glam.opendata.ch/project/334",
+      "type": "Text",
+      "label": {
+        "de": [
+          "GLAMhack-2026-Projektseite"
+        ],
+        "en": [
+          "GLAMhack 2026 project page"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Froschkönig mit Kamera und Licht"
+        ],
+        "en": [
+          "Frog King with camera and lights"
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Froschkönig"
+                ],
+                "en": [
+                  "Frog King"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/model/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Froschkoenig_v3.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Froschkönig"
+                    ],
+                    "en": [
+                      "Frog King"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": -0.00657,
+                    "y": -0.00043,
+                    "z": -0.00394
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Ansicht von vorne rechts"
+                  ],
+                  "en": [
+                    "Three-quarter view from the front right"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.0225,
+                  "z": 0.0
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0262,
+                    "y": 0.0458,
+                    "z": 0.0583
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/light-ambient",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/light/ambient",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Weiches Raumlicht"
+                  ],
+                  "en": [
+                    "Soft ambient light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/light-key",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/light/key",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Warmes Führungslicht von rechts oben"
+                  ],
+                  "en": [
+                    "Warm key light from upper right"
+                  ]
+                },
+                "color": "#FFF4E0",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 1.0,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/model",
+                  "type": "Annotation"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1/anno/light-key/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/froschkoenig/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0862,
+                    "y": 0.1519,
+                    "z": 0.1035
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

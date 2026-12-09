@@ -1,0 +1,353 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Marionettenpuppe (SKKG 46154)"
+    ],
+    "en": [
+      "Marionette (SKKG 46154)"
+    ]
+  },
+  "summary": {
+    "de": [
+      "3D-Modell «Marionettenpuppe» aus dem GLAMhack-2026-Projekt «Marionette Theatre, back in 3D», einem Papiertheater im Browser nach der SKKG-Sammlung. Die Scene stellt das Modell auf den Ursprung, mit Kamera und Licht."
+    ],
+    "en": [
+      "3D model «Marionette» from the GLAMhack 2026 project «Marionette Theatre, back in 3D», a paper theatre in the browser built from the SKKG collection. The Scene stands the model on the origin, with a camera and lights."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/marionette.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 266,
+      "height": 400
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Objekt"
+        ],
+        "en": [
+          "Object"
+        ]
+      },
+      "value": {
+        "de": [
+          "Marionettenpuppe"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Inventarnummer"
+        ],
+        "en": [
+          "Inventory number"
+        ]
+      },
+      "value": {
+        "none": [
+          "46154"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Sammlung"
+        ],
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "de": [
+          "Stiftung für Kunst, Kultur und Geschichte (SKKG), Winterthur"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Modellgrösse (B × H × T)"
+        ],
+        "en": [
+          "Model size (w × h × d)"
+        ]
+      },
+      "value": {
+        "de": [
+          "11,2 × 34,9 × 7,3 cm (Einheiten der GLB-Datei als Meter gelesen)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Herstellung des 3D-Modells"
+        ],
+        "en": [
+          "Making of the 3D model"
+        ]
+      },
+      "value": {
+        "de": [
+          "Rigged model with a 9-string control cross, built in Blender (blender/build_marionette.py) from the SKKG photo; see docs/marionette-model.md in the puppetshow repository."
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Projekt"
+        ],
+        "en": [
+          "Project"
+        ]
+      },
+      "value": {
+        "de": [
+          "GLAMhack 2026, «Marionette Theatre, back in 3D»"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlage: SKKG, digitale Sammlung, Inv. 46154 (Foto CC0). 3D-Modell: Kai Jauslin, GLAMhack 2026 (CC0)."
+      ],
+      "en": [
+        "Original: SKKG digital collection, inv. 46154 (photo CC0). 3D model: Kai Jauslin, GLAMhack 2026 (CC0)."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://digital.skkg.ch/de/intro/skkg%3Aobject%2F96da4bbf-e5b0-4a6f-a901-0736d225c13d",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Objekt in der SKKG-Sammlung"
+        ],
+        "en": [
+          "Object in the SKKG collection"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Marionettenpuppe mit Kamera und Licht"
+        ],
+        "en": [
+          "Marionette with camera and lights"
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Marionettenpuppe"
+                ],
+                "en": [
+                  "Marionette"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/model/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/export/marionette.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Marionettenpuppe"
+                    ],
+                    "en": [
+                      "Marionette"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.00066,
+                    "y": -9e-05,
+                    "z": -0.0023
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Ansicht von vorne rechts"
+                  ],
+                  "en": [
+                    "Three-quarter view from the front right"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.1743,
+                  "z": 0.0
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.1703,
+                    "y": 0.3256,
+                    "z": 0.3783
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/light-ambient",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/light/ambient",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Weiches Raumlicht"
+                  ],
+                  "en": [
+                    "Soft ambient light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/light-key",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/light/key",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Warmes Führungslicht von rechts oben"
+                  ],
+                  "en": [
+                    "Warm key light from upper right"
+                  ]
+                },
+                "color": "#FFF4E0",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 1.0,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/model",
+                  "type": "Annotation"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1/anno/light-key/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/marionette/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.5599,
+                    "y": 1.0141,
+                    "z": 0.6719
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
