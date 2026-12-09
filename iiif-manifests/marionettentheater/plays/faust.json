@@ -673,25 +673,13 @@
                 "commenting"
               ],
               "body": {
-                "type": "Choice",
-                "items": [
-                  {
-                    "type": "TextualBody",
-                    "value": "Szene 1: Akt 1. Hintergrund: kein Hintergrund. Requisiten: Becher. Die Marionette steht in der Bühnenmitte.",
-                    "language": [
-                      "de"
-                    ],
-                    "format": "text/plain"
-                  },
-                  {
-                    "type": "TextualBody",
-                    "value": "Scene 1: Akt 1. Backdrop: no backdrop. Stage objects: Cup. The marionette stands at centre stage.",
-                    "language": [
-                      "en"
-                    ],
-                    "format": "text/plain"
-                  }
-                ]
+                "type": "TextualBody",
+                "value": "Szene 1: Akt 1. Hintergrund: kein Hintergrund. Requisiten: Becher. Die Marionette steht in der Bühnenmitte.\nScene 1: Akt 1. Backdrop: no backdrop. Stage objects: Cup. The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
               },
               "scope": [
                 {
@@ -1353,25 +1341,13 @@
                 "commenting"
               ],
               "body": {
-                "type": "Choice",
-                "items": [
-                  {
-                    "type": "TextualBody",
-                    "value": "Szene 2: Akt 2. Hintergrund: Morschach. Requisiten: Hund, Katze. Die Marionette steht in der Bühnenmitte.",
-                    "language": [
-                      "de"
-                    ],
-                    "format": "text/plain"
-                  },
-                  {
-                    "type": "TextualBody",
-                    "value": "Scene 2: Akt 2. Backdrop: Morschach. Stage objects: Nativity figure: dog, Cat «Villa Poupée». The marionette stands at centre stage.",
-                    "language": [
-                      "en"
-                    ],
-                    "format": "text/plain"
-                  }
-                ]
+                "type": "TextualBody",
+                "value": "Szene 2: Akt 2. Hintergrund: Morschach. Requisiten: Hund, Katze. Die Marionette steht in der Bühnenmitte.\nScene 2: Akt 2. Backdrop: Morschach. Stage objects: Nativity figure: dog, Cat «Villa Poupée». The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
               },
               "scope": [
                 {

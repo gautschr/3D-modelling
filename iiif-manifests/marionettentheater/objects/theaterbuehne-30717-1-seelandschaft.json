@@ -1,0 +1,540 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Theaterbühne – Bühne mit Hintergrund «Seelandschaft»"
+    ],
+    "en": [
+      "Paper theatre stage – Stage with backdrop «Lake landscape»"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Die Papiertheaterbühne der SKKG als 3D-Modell, mit offenem Vorhang; jede Scene zeigt sie mit einem der vier gemalten Hintergründe, mit dem Zuschauerblick und dem Lichtstimmung «Neutral» der App."
+    ],
+    "en": [
+      "The SKKG paper theatre stage as a 3D model, with the curtain open; each Scene shows it with one of its four painted backdrops, with the audience view and the app's «Neutral» lighting."
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/thumbs/theaterbuehne-30717-1.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 400,
+      "height": 328
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Objekt"
+        ],
+        "en": [
+          "Object"
+        ]
+      },
+      "value": {
+        "de": [
+          "Theaterbühne"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Inventarnummer"
+        ],
+        "en": [
+          "Inventory number"
+        ]
+      },
+      "value": {
+        "none": [
+          "30717.1"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Sammlung"
+        ],
+        "en": [
+          "Collection"
+        ]
+      },
+      "value": {
+        "de": [
+          "Stiftung für Kunst, Kultur und Geschichte (SKKG), Winterthur"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Hintergründe"
+        ],
+        "en": [
+          "Backdrops"
+        ]
+      },
+      "value": {
+        "de": [
+          "Im Schloss · Vor dem Schloss · Morschach · Seelandschaft"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Herstellung des 3D-Modells"
+        ],
+        "en": [
+          "Making of the 3D model"
+        ]
+      },
+      "value": {
+        "de": [
+          "Bühne, Vorhang und Hintergründe aus den Fotos der gefalteten Papierbögen nachgebaut (Katja Rempel). In diesen Manifesten ist der Vorhang aus dem Modell genommen (models/stage_open.glb), weil ihn erst die App hochzieht."
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Masseinheit"
+        ],
+        "en": [
+          "Units"
+        ]
+      },
+      "value": {
+        "de": [
+          "1 Einheit = 1 m; Bühne 1,4 m breit"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Projekt"
+        ],
+        "en": [
+          "Project"
+        ]
+      },
+      "value": {
+        "de": [
+          "GLAMhack 2026, «Marionette Theatre, back in 3D»"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Teil von"
+        ],
+        "en": [
+          "Part of"
+        ]
+      },
+      "value": {
+        "none": [
+          "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1.json"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlage: SKKG, digitale Sammlung, Inv. 30717.1 (Fotos CC0). 3D-Modelle: Katja Rempel, GLAMhack 2026 (CC0)."
+      ],
+      "en": [
+        "Original: SKKG digital collection, inv. 30717.1 (photos CC0). 3D models: Katja Rempel, GLAMhack 2026 (CC0)."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://digital.skkg.ch/de/intro/skkg%3Aobject%2F75eef8be-9ba0-4361-b986-6d2a445625e6",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Objekt in der SKKG-Sammlung"
+        ],
+        "en": [
+          "Object in the SKKG collection"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Bühne mit Hintergrund «Seelandschaft»"
+        ],
+        "en": [
+          "Stage with backdrop «Lake landscape»"
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/stage",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Theaterbühne (SKKG 30717.1)"
+                ],
+                "en": [
+                  "Paper theatre stage (SKKG 30717.1)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/stage/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/stage_open.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Theaterbühne (SKKG 30717.1)"
+                    ],
+                    "en": [
+                      "Paper theatre stage (SKKG 30717.1)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/stage/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0214,
+                    "y": 0.5091,
+                    "z": 0.4004
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/backdrop",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hintergrund: Seelandschaft"
+                ],
+                "en": [
+                  "Backdrop: Lake landscape"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/backdrop/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/stage_parts/Background_Seelandschaft.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hintergrund: Seelandschaft"
+                    ],
+                    "en": [
+                      "Backdrop: Lake landscape"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.9873,
+                    "y": 0.9873,
+                    "z": 0.9873
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/backdrop/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.6267,
+                    "z": -0.3672
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Zuschauerblick"
+                  ],
+                  "en": [
+                    "Audience view"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.4,
+                  "z": -0.1
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 1.9
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-room",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/light/room",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Raumlicht"
+                  ],
+                  "en": [
+                    "Room light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.3,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-front-left",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/light/front-left",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht links (45°)"
+                  ],
+                  "en": [
+                    "Front light left (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-front-left/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-front-right",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/light/front-right",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht rechts (45°)"
+                  ],
+                  "en": [
+                    "Front light right (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-front-right/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-top",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/light/top",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Oberlicht"
+                  ],
+                  "en": [
+                    "Top light"
+                  ]
+                },
+                "color": "#FFB87B",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1/anno/light-top/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-seelandschaft/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 1.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

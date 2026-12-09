@@ -1,0 +1,847 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Faust – Szene 2: Akt 2"
+    ],
+    "en": [
+      "Faust – Scene 2: Akt 2"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Das Stück «Faust» aus dem GLAMhack-2026-Projekt «Marionette Theatre, back in 3D»: jede Szene des Stücks ist eine IIIF-Scene mit der SKKG-Papiertheaterbühne, dem gemalten Hintergrund, den Requisiten an ihren Plätzen (im Bühnenmassstab), der Marionette in der Bühnenmitte, dem Zuschauerblick und dem Lichtstimmung «Neutral» der App."
+    ],
+    "en": [
+      "The play «Faust» from the GLAMhack 2026 project «Marionette Theatre, back in 3D»: each scene of the play is a IIIF Scene with the SKKG paper theatre stage, the painted backdrop, the stage objects at their places (at stage scale), the marionette at centre stage, the audience view and the app's «Neutral» lighting."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Stück"
+        ],
+        "en": [
+          "Play"
+        ]
+      },
+      "value": {
+        "de": [
+          "Faust"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Szenen"
+        ],
+        "en": [
+          "Scenes"
+        ]
+      },
+      "value": {
+        "de": [
+          "1. Akt 1 · 2. Akt 2"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Requisiten"
+        ],
+        "en": [
+          "Stage objects"
+        ]
+      },
+      "value": {
+        "de": [
+          "Becher, Hund, Katze"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Quelle der Szenen"
+        ],
+        "en": [
+          "Scene source"
+        ]
+      },
+      "value": {
+        "none": [
+          "https://github.com/GLAMhack26-theatre/puppetshow/blob/main/assets/plays/faust.json"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Masseinheit"
+        ],
+        "en": [
+          "Units"
+        ]
+      },
+      "value": {
+        "de": [
+          "1 Einheit = 1 m; Bühne 1,4 m breit, Marionette 0,35 m hoch"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Projekt"
+        ],
+        "en": [
+          "Project"
+        ]
+      },
+      "value": {
+        "de": [
+          "GLAMhack 2026, «Marionette Theatre, back in 3D»"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Teil von"
+        ],
+        "en": [
+          "Part of"
+        ]
+      },
+      "value": {
+        "none": [
+          "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust.json"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle (CC0) – Bühne und Hintergründe: Katja Rempel; Marionette: Kai Jauslin; Requisiten: Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models (CC0) – stage and backdrops: Katja Rempel; marionette: Kai Jauslin; stage objects: Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/plays/faust.json",
+      "type": "Dataset",
+      "label": {
+        "de": [
+          "Szenen des Stücks (App-Format)"
+        ],
+        "en": [
+          "Scenes of the play (app format)"
+        ]
+      },
+      "format": "application/json"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Szene 2: Akt 2"
+        ],
+        "en": [
+          "Scene 2: Akt 2"
+        ]
+      },
+      "summary": {
+        "de": [
+          "Hintergrund: Morschach. Requisiten: Hund, Katze. Licht: Neutral."
+        ],
+        "en": [
+          "Backdrop: Morschach. Stage objects: Nativity figure: dog, Cat «Villa Poupée». Lighting: Neutral."
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/stage",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Theaterbühne (SKKG 30717.1)"
+                ],
+                "en": [
+                  "Paper theatre stage (SKKG 30717.1)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/stage/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/stage_open.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Theaterbühne (SKKG 30717.1)"
+                    ],
+                    "en": [
+                      "Paper theatre stage (SKKG 30717.1)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/stage/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0214,
+                    "y": 0.5091,
+                    "z": 0.4004
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/backdrop",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hintergrund: Morschach"
+                ],
+                "en": [
+                  "Backdrop: Morschach"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/backdrop/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/stage_parts/Background_Morschach.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hintergrund: Morschach"
+                    ],
+                    "en": [
+                      "Backdrop: Morschach"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.9873,
+                    "y": 0.9873,
+                    "z": 0.9873
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/backdrop/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.6267,
+                    "z": -0.3672
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/01-hund-38872-24",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hund"
+                ],
+                "en": [
+                  "Nativity figure: dog"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/01-hund-38872-24/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Hund_38872.24.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hund"
+                    ],
+                    "en": [
+                      "Nativity figure: dog"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.00094,
+                    "y": 6e-05,
+                    "z": 3e-05
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 15.7,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/01-hund-38872-24/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4775,
+                    "y": 0.0,
+                    "z": -0.0886
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/02-katze-29404-202",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Katze"
+                ],
+                "en": [
+                  "Cat «Villa Poupée»"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/02-katze-29404-202/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Katze_29404.202.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Katze"
+                    ],
+                    "en": [
+                      "Cat «Villa Poupée»"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.0003,
+                    "y": 0.0,
+                    "z": 0.00495
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 5.5,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/02-katze-29404-202/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.5264,
+                    "y": 0.0,
+                    "z": -0.0424
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/marionette",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Marionette (SKKG 46154)"
+                ],
+                "en": [
+                  "Marionette (SKKG 46154)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/marionette/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/export/marionette.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Marionette (SKKG 46154)"
+                    ],
+                    "en": [
+                      "Marionette (SKKG 46154)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/marionette/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Zuschauerblick"
+                  ],
+                  "en": [
+                    "Audience view"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.4,
+                  "z": -0.1
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 1.9
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-room",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/light/room",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Raumlicht"
+                  ],
+                  "en": [
+                    "Room light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.3,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-front-left",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/light/front-left",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht links (45°)"
+                  ],
+                  "en": [
+                    "Front light left (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-front-left/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-front-right",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/light/front-right",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht rechts (45°)"
+                  ],
+                  "en": [
+                    "Front light right (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-front-right/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-top",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/light/top",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Oberlicht"
+                  ],
+                  "en": [
+                    "Top light"
+                  ]
+                },
+                "color": "#FFB87B",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-top/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 1.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-followspot",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/light/followspot",
+                "type": "SpotLight",
+                "label": {
+                  "de": [
+                    "Profilscheinwerfer (Verfolger)"
+                  ],
+                  "en": [
+                    "Follow spot"
+                  ]
+                },
+                "color": "#FFE8D5",
+                "angle": 8.5,
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.27,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/marionette",
+                  "type": "Annotation"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/light-followspot/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.5,
+                    "y": 1.1,
+                    "z": 1.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/camera-scene",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/camera/2",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Szenenkamera (näher am Bühnenbild)"
+                  ],
+                  "en": [
+                    "Scene camera (closer to the set)"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": -0.05
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/camera-scene/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.45,
+                    "y": 0.42,
+                    "z": 1.05
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/comments",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/comment/1",
+              "type": "Annotation",
+              "motivation": [
+                "commenting"
+              ],
+              "body": {
+                "type": "TextualBody",
+                "value": "Szene 2: Akt 2. Hintergrund: Morschach. Requisiten: Hund, Katze. Die Marionette steht in der Bühnenmitte.\nScene 2: Akt 2. Backdrop: Morschach. Stage objects: Nativity figure: dog, Cat «Villa Poupée». The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
+              },
+              "scope": [
+                {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/anno/camera-scene",
+                  "type": "Annotation"
+                }
+              ],
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1/comment/1/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/faust-scene-2/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.45,
+                    "z": -0.3222
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

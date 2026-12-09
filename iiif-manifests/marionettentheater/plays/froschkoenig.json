@@ -874,25 +874,13 @@
                 "commenting"
               ],
               "body": {
-                "type": "Choice",
-                "items": [
-                  {
-                    "type": "TextualBody",
-                    "value": "Szene 1: Am Brunnen. Hintergrund: Seelandschaft. Requisiten: Kugel, Brunnen, Frosch. Die Marionette steht in der Bühnenmitte.",
-                    "language": [
-                      "de"
-                    ],
-                    "format": "text/plain"
-                  },
-                  {
-                    "type": "TextualBody",
-                    "value": "Scene 1: Am Brunnen. Backdrop: Lake landscape. Stage objects: Cannonball, Fountain, Pair of animal figures: frog. The marionette stands at centre stage.",
-                    "language": [
-                      "en"
-                    ],
-                    "format": "text/plain"
-                  }
-                ]
+                "type": "TextualBody",
+                "value": "Szene 1: Am Brunnen. Hintergrund: Seelandschaft. Requisiten: Kugel, Brunnen, Frosch. Die Marionette steht in der Bühnenmitte.\nScene 1: Am Brunnen. Backdrop: Lake landscape. Stage objects: Cannonball, Fountain, Pair of animal figures: frog. The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
               },
               "scope": [
                 {
@@ -1746,25 +1734,13 @@
                 "commenting"
               ],
               "body": {
-                "type": "Choice",
-                "items": [
-                  {
-                    "type": "TextualBody",
-                    "value": "Szene 2: Im Schloss. Hintergrund: Im Schloss. Requisiten: Kugel, Stuhl, Becher, Katze, Truhe. Die Marionette steht in der Bühnenmitte.",
-                    "language": [
-                      "de"
-                    ],
-                    "format": "text/plain"
-                  },
-                  {
-                    "type": "TextualBody",
-                    "value": "Scene 2: Im Schloss. Backdrop: Inside the castle. Stage objects: Cannonball, Chair, Cup, Cat «Villa Poupée», Chest. The marionette stands at centre stage.",
-                    "language": [
-                      "en"
-                    ],
-                    "format": "text/plain"
-                  }
-                ]
+                "type": "TextualBody",
+                "value": "Szene 2: Im Schloss. Hintergrund: Im Schloss. Requisiten: Kugel, Stuhl, Becher, Katze, Truhe. Die Marionette steht in der Bühnenmitte.\nScene 2: Im Schloss. Backdrop: Inside the castle. Stage objects: Cannonball, Chair, Cup, Cat «Villa Poupée», Chest. The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
               },
               "scope": [
                 {

@@ -741,25 +741,13 @@
                 "commenting"
               ],
               "body": {
-                "type": "Choice",
-                "items": [
-                  {
-                    "type": "TextualBody",
-                    "value": "Szene 1: Schloss. Hintergrund: Im Schloss. Requisiten: Kugel. Die Marionette steht in der Bühnenmitte.",
-                    "language": [
-                      "de"
-                    ],
-                    "format": "text/plain"
-                  },
-                  {
-                    "type": "TextualBody",
-                    "value": "Scene 1: Schloss. Backdrop: Inside the castle. Stage objects: Cannonball. The marionette stands at centre stage.",
-                    "language": [
-                      "en"
-                    ],
-                    "format": "text/plain"
-                  }
-                ]
+                "type": "TextualBody",
+                "value": "Szene 1: Schloss. Hintergrund: Im Schloss. Requisiten: Kugel. Die Marionette steht in der Bühnenmitte.\nScene 1: Schloss. Backdrop: Inside the castle. Stage objects: Cannonball. The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
               },
               "scope": [
                 {
