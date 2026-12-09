@@ -10,7 +10,8 @@ IIIF Presentation API 4.0 manifests and IIIF Content State 1.0 annotations for t
   one Manifest per stage object and the marionette (the app's IIIF card can load them as props).
 - `collection.json`: a Collection with the plays, the stage, the stage objects and the marionette.
 - `content-states/`: one Content State Annotation per Scene (motivation `contentState`, target Scene with `partOf` Manifest).
-- `models/stage_open.glb`: the stage model of the app without its curtain (the app rolls the curtain up in code; a viewer would show it closed).
+- `models/`: copies of the app's stage (`stage_open.glb`, without the drapes, which the app rolls up during a play) and backdrops (`backdrop_*.glb`).
+  Their paper materials are lit instead of unlit: Voyager drops the alpha mask of unlit materials and would show the cut-out paper parts as solid rectangles.
 - `thumbs/`: 400 px thumbnails made from the SKKG photos (CC0).
 
 **Licences:** all 3D models are CC0, both those made from SKKG photos and those invented with AI (Brunnen, Laterne, Froschkönig); every Manifest carries `rights` CC0.

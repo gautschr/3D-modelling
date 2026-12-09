@@ -288,7 +288,7 @@
                 "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig-scene-1/scene/1/anno/backdrop/body",
                 "type": "SpecificResource",
                 "source": {
-                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/stage_parts/Background_Seelandschaft.glb",
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/backdrop_seelandschaft.glb",
                   "type": "Model",
                   "label": {
                     "de": [

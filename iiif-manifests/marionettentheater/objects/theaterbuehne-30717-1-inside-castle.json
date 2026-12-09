@@ -12,10 +12,10 @@
   },
   "summary": {
     "de": [
-      "Die Papiertheaterbühne der SKKG als 3D-Modell, mit offenem Vorhang; jede Scene zeigt sie mit einem der vier gemalten Hintergründe, mit dem Zuschauerblick und dem Lichtstimmung «Neutral» der App."
+      "Die Papiertheaterbühne der SKKG als 3D-Modell, wie in der App während des Spiels (ohne Draperie); jede Scene zeigt sie mit einem der vier gemalten Hintergründe, mit dem Zuschauerblick und dem Lichtstimmung «Neutral» der App."
     ],
     "en": [
-      "The SKKG paper theatre stage as a 3D model, with the curtain open; each Scene shows it with one of its four painted backdrops, with the audience view and the app's «Neutral» lighting."
+      "The SKKG paper theatre stage as a 3D model, as the app shows it during a play (without the drapes); each Scene shows it with one of its four painted backdrops, with the audience view and the app's «Neutral» lighting."
     ]
   },
   "thumbnail": [
@@ -99,7 +99,7 @@
       },
       "value": {
         "de": [
-          "Bühne, Vorhang und Hintergründe aus den Fotos der gefalteten Papierbögen nachgebaut (Katja Rempel). In diesen Manifesten ist der Vorhang aus dem Modell genommen (models/stage_open.glb), weil ihn erst die App hochzieht."
+          "Bühne, Vorhang und Hintergründe aus den Fotos der gefalteten Papierbögen nachgebaut (Katja Rempel). In diesen Manifesten ist die Draperie aus dem Modell genommen, wie in der App während des Spiels; die Papierteile haben beleuchtete statt unbeleuchtete Materialien, damit auch Voyager ihre ausgeschnittenen Ränder zeigt (models/)."
         ]
       }
     },
@@ -280,7 +280,7 @@
                 "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/objects/theaterbuehne-30717-1-inside-castle/scene/1/anno/backdrop/body",
                 "type": "SpecificResource",
                 "source": {
-                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/stage_parts/Background_Inside_Castle.glb",
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/backdrop_inside-castle.glb",
                   "type": "Model",
                   "label": {
                     "de": [
