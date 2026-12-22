@@ -23,7 +23,7 @@ Generated with `build_story.py`; the matrix is read from `results.csv` (edit tha
 | **A** One Manifest, 3 Scenes + Range | ❌ test – blank screen | ⚠️ test – scene 1 with frog sound, no menu to switch to next scene | ❌ test – blank screen | ❌ test – blank screen |
 | **B1** 1 · Am Brunnen – follow spot on the marionette, frogs croaking | ❌ test – blank screen | ⚠️ test – scene 1 with frog sound, spot too faint | ❌ test – blank screen | ❌ test – blank screen |
 | **B2** 2 · Im Schloss (in the castle) | ✅ test – scene 2 with annotation and menu | ✅ test – scene 2 with annotation | ✅ test – scene 2 without annotation | ✅ test – scene 2 without annotation |
-| **B3** 3 · Curtain | ❌ test – blank screen | ⚠️ test – red curtain but no sound | ❌ test – blank screen | ❌ test – blank screen |
+| **B3** 3 · Curtain | ❌ test – blank screen | ✅ test – red curtain with clapping sound | ❌ test – blank screen | ❌ test – blank screen |
 | **B·C** Collection of the 3 Manifests | ❌ test – blank screen and no menu | ❌ test – blank screend and error message not a IIIF manifest | ❌ test – blank screen and no menu and failed to load document error message | ❌ test – blank screen and no menu |
 
 ## Files and viewer links
