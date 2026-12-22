@@ -67,15 +67,15 @@ CS·enc,Aleph+UV,no,test,2026-12-22,"empty viewer, loading infinitely"
 CS·enc,Kompakkt,no,test,2026-12-22,"empty viewer, loading infinitely"
 CS·enc,Voyager,no,test,2026-12-22,"failed to load Manifest"
 CS·enc,X_ITE,no,test,2026-12-22,"other model shown, only `?manifest=` is read"
-C2,Aleph+UV,?,,,
-C2,Kompakkt,?,,,
-C2,Voyager,?,,,
-C2,X_ITE,?,,,
-B·spot,Aleph+UV,?,,,
-B·spot,Kompakkt,?,,,
-B·spot,Voyager,?,,,
-B·spot,X_ITE,?,,,
-B·spot·pt,Aleph+UV,?,,,
-B·spot·pt,Kompakkt,?,,,
-B·spot·pt,Voyager,?,,,
-B·spot·pt,X_ITE,?,,,
+C2,Aleph+UV,no,test,2026-12-22,opens on neutral scene
+C2,Kompakkt,no,test,2026-12-22,opens on neutral scene
+C2,Voyager,no,test,2026-12-22,"opens on dark red (Dramatic) scene, stacks all"
+C2,X_ITE,no,test,2026-12-22,opens on neutral scene
+B·spot,Aleph+UV,no,test,2026-12-22,no spot
+B·spot,Kompakkt,no,test,2026-12-22,no spot
+B·spot,Voyager,no,test,2026-12-22,no spot
+B·spot,X_ITE,no,test,2026-12-22,no spot
+B·spot·pt,Aleph+UV,no,test,2026-12-22,no spot
+B·spot·pt,Kompakkt,no,test,2026-12-22,no spot
+B·spot·pt,Voyager,no,test,2026-12-22,no spot
+B·spot·pt,X_ITE,no,test,2026-12-22,no spot
