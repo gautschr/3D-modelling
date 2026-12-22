@@ -1,0 +1,93 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-collection.json",
+  "type": "Collection",
+  "label": {
+    "de": [
+      "Der Froschkönig – drei Bilder mit Ton"
+    ],
+    "en": [
+      "Der Froschkönig – three scenes with sound"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Ein Manifest pro Bild; die Collection ist das Menü."
+    ],
+    "en": [
+      "One Manifest per scene; the Collection is the menu."
+    ]
+  },
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle (CC0) – Bühne und Hintergründe: Katja Rempel; Marionette: Kai Jauslin; Requisiten: Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models (CC0) – stage and backdrops: Katja Rempel; marionette: Kai Jauslin; stage objects: Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "1 · Am Brunnen – Verfolger auf der Marionette, Froschquaken"
+        ],
+        "en": [
+          "1 · Am Brunnen – follow spot on the marionette, frogs croaking"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-2-schloss.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "2 · Im Schloss"
+        ],
+        "en": [
+          "2 · Im Schloss (in the castle)"
+        ]
+      }
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "3 · Vorhang"
+        ],
+        "en": [
+          "3 · Curtain"
+        ]
+      }
+    }
+  ]
+}

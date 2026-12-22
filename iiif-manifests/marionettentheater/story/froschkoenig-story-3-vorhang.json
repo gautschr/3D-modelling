@@ -1,0 +1,571 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "3 · Vorhang"
+    ],
+    "en": [
+      "3 · Curtain"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Bild 3 von 3 der Folge «Der Froschkönig – drei Bilder mit Ton»."
+    ],
+    "en": [
+      "Scene 3 of 3 of the sequence «Der Froschkönig – three scenes with sound»."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Stück"
+        ],
+        "en": [
+          "Play"
+        ]
+      },
+      "value": {
+        "de": [
+          "Der Froschkönig"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ablauf"
+        ],
+        "en": [
+          "Sequence"
+        ]
+      },
+      "value": {
+        "de": [
+          "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Vorhangmusik)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ton 1"
+        ],
+        "en": [
+          "Sound 1"
+        ]
+      },
+      "value": {
+        "none": [
+          "Asaguare, «Bigfrogs», CC BY-NC-SA 3.0, https://archive.org/details/Bigfrogs"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ton 2"
+        ],
+        "en": [
+          "Sound 2"
+        ]
+      },
+      "value": {
+        "none": [
+          "Oda Klonk, «Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)», CC BY-NC-ND 3.0, https://archive.org/details/OdaKlonkEinHausDasKlingt"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Erzeugt mit"
+        ],
+        "en": [
+          "Generated with"
+        ]
+      },
+      "value": {
+        "none": [
+          "build_story.py"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle (CC0) – Bühne und Hintergründe: Katja Rempel; Marionette: Kai Jauslin; Requisiten: Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models (CC0) – stage and backdrops: Katja Rempel; marionette: Kai Jauslin; stage objects: Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Das ganze Stück"
+        ],
+        "en": [
+          "The whole play"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "3 · Vorhang"
+        ],
+        "en": [
+          "3 · Curtain"
+        ]
+      },
+      "summary": {
+        "de": [
+          "Hintergrund: Seelandschaft. Requisiten: Kugel, Brunnen, Frosch. Licht: Neutral."
+        ],
+        "en": [
+          "Backdrop: Lake landscape. Stage objects: Cannonball, Fountain, Pair of animal figures: frog. Lighting: Neutral."
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/stage",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Theaterbühne mit Draperie (SKKG 30717.1)"
+                ],
+                "en": [
+                  "Paper theatre stage with drapes (SKKG 30717.1)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/stage/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/stage_closed.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Theaterbühne mit Draperie (SKKG 30717.1)"
+                    ],
+                    "en": [
+                      "Paper theatre stage with drapes (SKKG 30717.1)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/stage/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0214,
+                    "y": 0.5091,
+                    "z": 0.4004
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/curtain",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hauptvorhang (geschlossen)"
+                ],
+                "en": [
+                  "Main curtain (lowered)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/curtain/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/main_curtain.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hauptvorhang (geschlossen)"
+                    ],
+                    "en": [
+                      "Main curtain (lowered)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.89799,
+                    "y": 1.24477,
+                    "z": 1.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/curtain/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.7901,
+                    "z": 0.36
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Zuschauerblick"
+                  ],
+                  "en": [
+                    "Audience view"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.4,
+                  "z": -0.1
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 1.9
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-room",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/light/room",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Raumlicht"
+                  ],
+                  "en": [
+                    "Room light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.3,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-front-left",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/light/front-left",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht links (45°)"
+                  ],
+                  "en": [
+                    "Front light left (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-front-left/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-front-right",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/light/front-right",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht rechts (45°)"
+                  ],
+                  "en": [
+                    "Front light right (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-front-right/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-top",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/light/top",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Oberlicht"
+                  ],
+                  "en": [
+                    "Top light"
+                  ]
+                },
+                "color": "#FFB87B",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.4,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/light-top/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 1.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/audio-curtain",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Vorhangmusik der App (Oda Klonk, «Eröffnung»)"
+                ],
+                "en": [
+                  "The app's curtain music (Oda Klonk, «Eröffnung»)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/audio/curtain",
+                "type": "AmbientAudio",
+                "label": {
+                  "de": [
+                    "Vorhangmusik der App (Oda Klonk, «Eröffnung»)"
+                  ],
+                  "en": [
+                    "The app's curtain music (Oda Klonk, «Eröffnung»)"
+                  ]
+                },
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/audio/curtain/source",
+                  "type": "SpecificResource",
+                  "source": {
+                    "id": "https://archive.org/download/OdaKlonkEinHausDasKlingt/OdaKlonk_Ein%20Haus%20das%20klingt.mp3",
+                    "type": "Audio",
+                    "format": "audio/mpeg",
+                    "label": {
+                      "none": [
+                        "Oda Klonk: Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)"
+                      ]
+                    },
+                    "rights": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+                  },
+                  "selector": [
+                    {
+                      "type": "FragmentSelector",
+                      "value": "t=38,51"
+                    }
+                  ]
+                },
+                "volume": {
+                  "type": "Quantity",
+                  "quantityValue": 0.6,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1",
+                "type": "Scene"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-collection.json",
+      "type": "Collection"
+    }
+  ]
+}

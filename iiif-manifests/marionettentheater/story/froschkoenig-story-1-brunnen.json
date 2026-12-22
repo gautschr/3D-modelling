@@ -1,0 +1,940 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "1 · Am Brunnen – Verfolger auf der Marionette, Froschquaken"
+    ],
+    "en": [
+      "1 · Am Brunnen – follow spot on the marionette, frogs croaking"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Bild 1 von 3 der Folge «Der Froschkönig – drei Bilder mit Ton»."
+    ],
+    "en": [
+      "Scene 1 of 3 of the sequence «Der Froschkönig – three scenes with sound»."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Stück"
+        ],
+        "en": [
+          "Play"
+        ]
+      },
+      "value": {
+        "de": [
+          "Der Froschkönig"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ablauf"
+        ],
+        "en": [
+          "Sequence"
+        ]
+      },
+      "value": {
+        "de": [
+          "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Vorhangmusik)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ton 1"
+        ],
+        "en": [
+          "Sound 1"
+        ]
+      },
+      "value": {
+        "none": [
+          "Asaguare, «Bigfrogs», CC BY-NC-SA 3.0, https://archive.org/details/Bigfrogs"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Ton 2"
+        ],
+        "en": [
+          "Sound 2"
+        ]
+      },
+      "value": {
+        "none": [
+          "Oda Klonk, «Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)», CC BY-NC-ND 3.0, https://archive.org/details/OdaKlonkEinHausDasKlingt"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Erzeugt mit"
+        ],
+        "en": [
+          "Generated with"
+        ]
+      },
+      "value": {
+        "none": [
+          "build_story.py"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle (CC0) – Bühne und Hintergründe: Katja Rempel; Marionette: Kai Jauslin; Requisiten: Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models (CC0) – stage and backdrops: Katja Rempel; marionette: Kai Jauslin; stage objects: Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "seeAlso": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/plays/froschkoenig.json",
+      "type": "Manifest",
+      "label": {
+        "de": [
+          "Das ganze Stück"
+        ],
+        "en": [
+          "The whole play"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "1 · Am Brunnen – Verfolger auf der Marionette, Froschquaken"
+        ],
+        "en": [
+          "1 · Am Brunnen – follow spot on the marionette, frogs croaking"
+        ]
+      },
+      "summary": {
+        "de": [
+          "Hintergrund: Seelandschaft. Requisiten: Kugel, Brunnen, Frosch. Licht: Neutral."
+        ],
+        "en": [
+          "Backdrop: Lake landscape. Stage objects: Cannonball, Fountain, Pair of animal figures: frog. Lighting: Neutral."
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/stage",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Theaterbühne (SKKG 30717.1)"
+                ],
+                "en": [
+                  "Paper theatre stage (SKKG 30717.1)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/stage/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/stage_open.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Theaterbühne (SKKG 30717.1)"
+                    ],
+                    "en": [
+                      "Paper theatre stage (SKKG 30717.1)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/stage/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0214,
+                    "y": 0.5091,
+                    "z": 0.4004
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/backdrop",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hintergrund: Seelandschaft"
+                ],
+                "en": [
+                  "Backdrop: Lake landscape"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/backdrop/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/backdrop_seelandschaft.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hintergrund: Seelandschaft"
+                    ],
+                    "en": [
+                      "Backdrop: Lake landscape"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.9873,
+                    "y": 0.9873,
+                    "z": 0.9873
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/backdrop/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.6267,
+                    "z": -0.3672
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/01-kugel-38896-3",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Kugel"
+                ],
+                "en": [
+                  "Cannonball"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/01-kugel-38896-3/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Kugel_38896.3.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Kugel"
+                    ],
+                    "en": [
+                      "Cannonball"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.00014,
+                    "y": -3e-05,
+                    "z": -0.00034
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.2,
+                    "y": 0.2,
+                    "z": 0.2
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/01-kugel-38896-3/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3133,
+                    "y": 0.0,
+                    "z": 0.1928
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/02-brunnen",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Brunnen"
+                ],
+                "en": [
+                  "Fountain"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/02-brunnen/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Brunnen.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Brunnen"
+                    ],
+                    "en": [
+                      "Fountain"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": -0.02329,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": -1.9,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/02-brunnen/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.366,
+                    "y": 0.0,
+                    "z": -0.0261
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/03-frosch-49790",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Frosch"
+                ],
+                "en": [
+                  "Pair of animal figures: frog"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/03-frosch-49790/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Frosch_49790_v3.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Frosch"
+                    ],
+                    "en": [
+                      "Pair of animal figures: frog"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.0002,
+                    "y": 0.00443,
+                    "z": 0.00032
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 6.0,
+                    "y": 6.0,
+                    "z": 6.0
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 12.7,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/03-frosch-49790/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.366,
+                    "y": 0.0,
+                    "z": -0.1415
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/marionette",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Marionette (SKKG 46154)"
+                ],
+                "en": [
+                  "Marionette (SKKG 46154)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/marionette/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/export/marionette.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Marionette (SKKG 46154)"
+                    ],
+                    "en": [
+                      "Marionette (SKKG 46154)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/marionette/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/camera/1",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Zuschauerblick"
+                  ],
+                  "en": [
+                    "Audience view"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.4,
+                  "z": -0.1
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 1.9
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-room",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/light/room",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Raumlicht"
+                  ],
+                  "en": [
+                    "Room light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.1,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-front-left",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/light/front-left",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht links (45°)"
+                  ],
+                  "en": [
+                    "Front light left (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.15,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-front-left/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-front-right",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/light/front-right",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht rechts (45°)"
+                  ],
+                  "en": [
+                    "Front light right (45°)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.15,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-front-right/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-top",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/light/top",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Oberlicht"
+                  ],
+                  "en": [
+                    "Top light"
+                  ]
+                },
+                "color": "#FFB87B",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.15,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-top/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 1.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-followspot",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/light/followspot",
+                "type": "SpotLight",
+                "label": {
+                  "de": [
+                    "Profilscheinwerfer (Verfolger)"
+                  ],
+                  "en": [
+                    "Follow spot"
+                  ]
+                },
+                "color": "#FFE8D5",
+                "angle": 12.0,
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 1.0,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.2,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/light-followspot/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.5,
+                    "y": 1.1,
+                    "z": 1.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/camera-scene",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/camera/2",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Szenenkamera (näher am Bühnenbild)"
+                  ],
+                  "en": [
+                    "Scene camera (closer to the set)"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": -0.05
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/camera-scene/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.45,
+                    "y": 0.42,
+                    "z": 1.05
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/audio-frogs",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Froschquaken (Bigfrogs)"
+                ],
+                "en": [
+                  "Frogs croaking (Bigfrogs)"
+                ]
+              },
+              "timeMode": "loop",
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/audio/frogs",
+                "type": "AmbientAudio",
+                "label": {
+                  "de": [
+                    "Froschquaken (Bigfrogs)"
+                  ],
+                  "en": [
+                    "Frogs croaking (Bigfrogs)"
+                  ]
+                },
+                "source": {
+                  "id": "https://archive.org/download/Bigfrogs/BigfrogsHiFi.mp3",
+                  "type": "Audio",
+                  "format": "audio/mpeg",
+                  "label": {
+                    "none": [
+                      "Asaguare: Bigfrogs"
+                    ]
+                  },
+                  "rights": "http://creativecommons.org/licenses/by-nc-sa/3.0/"
+                },
+                "volume": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                "type": "Scene"
+              }
+            }
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/comments",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/comment/1",
+              "type": "Annotation",
+              "motivation": [
+                "commenting"
+              ],
+              "body": {
+                "type": "TextualBody",
+                "value": "Szene 1: Am Brunnen. Hintergrund: Seelandschaft. Requisiten: Kugel, Brunnen, Frosch. Die Marionette steht in der Bühnenmitte.\nScene 1: Am Brunnen. Backdrop: Lake landscape. Stage objects: Cannonball, Fountain, Pair of animal figures: frog. The marionette stands at centre stage.",
+                "language": [
+                  "de",
+                  "en"
+                ],
+                "format": "text/plain"
+              },
+              "scope": [
+                {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/anno/camera-scene",
+                  "type": "Annotation"
+                }
+              ],
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1/comment/1/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-1-brunnen/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.45,
+                    "z": -0.3222
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "partOf": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-collection.json",
+      "type": "Collection"
+    }
+  ]
+}
