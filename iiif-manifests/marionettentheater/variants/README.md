@@ -20,7 +20,7 @@ Lighting moods are the app's four built-in light scenes (`src/stage/lighting.ts`
 | **C2** `start` on a non-red Scene | ❌ test – opens on neutral scene | ❌ test – opens on neutral scene | ❌ test – opens on dark red (Dramatic) scene, stacks all | ❌ test – opens on neutral scene |
 | **B·spot** Bright spot, `lookAt` Annotation | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot |
 | **B·spot·pt** Bright spot, `lookAt` point | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot |
-| **B·spot·solo** Spot only, intensity 1 | ❌ test – no spot | ✅ test – very faint but visible | ✅ test – very faint but visible | ❌ test – no spot |
+| **B·spot·solo** Spot only, intensity 1 | ❌ test – no spot | ⚠️ test – very faint but visible | ⚠️ test – very faint but visible | ❌ test – no spot |
 | **B·spot·50** Spot only, intensity 50 (invalid) | ❌ test – no spot | ✅ test – spot visible | ✅ test – spot visible | ✅ test – spot visible |
 | **D** `hidden` on cameras | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera |
 | **E** `hidden` on lights | ❌ test – lights ignored altogether | ✅ test – first light on | ⚠️ test – overbright - probably all lights on | ✅ test – first light on |
