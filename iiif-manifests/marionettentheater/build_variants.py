@@ -299,6 +299,41 @@ class Variants:
         self.row("C", name, "`start` on a Scene", "Manifest `start` → Scene 4 of 4",
                  "opens on the Dramatic Scene (dark, red)", "opens on Neutral (Scene 1), or stacks all four", cv=3)
 
+    def v03b_start_morning(self):
+        """Re-check of C: `start` on a Scene that is not red."""
+        name = "v03b-start-morning"
+        scenes = [self.mood_scene(self.sid(name, n), mood) for n, mood in enumerate(MOODS, 1)]
+        self.manifest(name, "C2 – start (Morgen)", "C2 – start (Morning)",
+                      "Wie C, aber `start` verweist auf die dritte Scene (Morgenstimmung, hell). Prüft, ob ein Viewer `start` liest oder nur die Lichter aller Scenes mischt (dann dominiert Rot).",
+                      "Like C, but `start` points to the third Scene (Morning, bright). Checks whether a viewer reads `start` or only merges the lights of all Scenes (then red dominates).",
+                      scenes, start={"id": scenes[2]["id"], "type": "Scene"})
+        self.row("C2", name, "`start` on a non-red Scene", "like C, `start` → Scene 3 of 4 (Morning)",
+                 "opens on the Morning Scene (bright, pale blue top light)",
+                 "opens on Neutral (Scene 1); red tint = the lights of all Scenes are merged", cv=2)
+
+    def v02b_spot(self):
+        """Re-check of B: the Dramatic setting with a bright, wide follow spot, once aimed at the marionette annotation, once at a point."""
+        for key, suffix, aim_de, aim_en in (
+            ("B·spot", "anno", "auf die Annotation der Marionette (`lookAt` → Annotation, wie in B)", "at the marionette's annotation (`lookAt` → Annotation, as in B)"),
+            ("B·spot·pt", "point", "auf einen Punkt bei der Marionette (`lookAt` → PointSelector)", "at a point at the marionette (`lookAt` → PointSelector)"),
+        ):
+            name = f"v02b-spot-{suffix}"
+            sid = self.sid(name)
+            sc = self.mood_scene(sid, "dramatisch")
+            for a in sc["items"][0]["items"]:
+                if a["id"].endswith("-followspot"):
+                    a["body"]["intensity"] = intensity(1.0)
+                    a["body"]["angle"] = 20.0
+                    if suffix == "point":
+                        a["body"]["lookAt"] = point(self.st.center_x, 0.2, 0.0)
+            self.manifest(name, f"{key} – heller Verfolger", f"{key} – bright follow spot",
+                          f"Wie B (Dramatisch), aber der Verfolger hat Intensität 1.0 und einen Kegel von 2 × 20°; er zielt {aim_de}.",
+                          f"Like B (Dramatic), but the follow spot has intensity 1.0 and a 2 × 20° cone; it is aimed {aim_en}.", [sc])
+            self.row(key, name, f"Bright spot, `lookAt` {'Annotation' if suffix == 'anno' else 'point'}",
+                     f"B Dramatic with spot intensity 1.0, angle 20°, `lookAt` → {'marionette Annotation' if suffix == 'anno' else 'PointSelector'}",
+                     "a clear white circle of light on the marionette and the stage floor around it",
+                     "no visible spot (compare B·spot vs B·spot·pt: only the point works = `lookAt` → Annotation not read)", cv=0)
+
     def v04_hidden_cameras(self):
         """One Scene, three cameras; the first two are hidden, so the audience view must be the default."""
         name = "v04-hidden-cameras"
@@ -647,7 +682,7 @@ class Variants:
         (self.out / "variants" / "README.md").write_text("\n".join(L) + "\n", "utf-8")
 
     def run(self):
-        for f in (self.v01_scenes, self.v02_manifest_per_setting, self.v03_start, self.v04_hidden_cameras, self.v05_hidden_lights, self.v06_activating,
+        for f in (self.v01_scenes, self.v02_manifest_per_setting, self.v03_start, self.v03b_start_morning, self.v02b_spot, self.v04_hidden_cameras, self.v05_hidden_lights, self.v06_activating,
                   self.v07_choice_backdrop, self.v08_choice_lights, self.v09_nested, self.v10_timed_scenes, self.v11_timed_lights, self.v12_choice_camera, self.v13_activating_backdrop, self.v14_content_state):
             f()
         self.readme()
