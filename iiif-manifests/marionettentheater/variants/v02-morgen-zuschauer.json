@@ -1,0 +1,612 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer.json",
+  "type": "Manifest",
+  "label": {
+    "de": [
+      "Test B – ein Manifest pro Einstellung – Der Froschkönig, Szene 1"
+    ],
+    "en": [
+      "Test B – one Manifest per setting – Der Froschkönig, scene 1"
+    ]
+  },
+  "summary": {
+    "de": [
+      "Ein Manifest mit genau einer Scene für eine Einstellung (Licht und Blickwinkel)."
+    ],
+    "en": [
+      "A Manifest with exactly one Scene for one setting (lighting and viewpoint)."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "de": [
+          "Szene"
+        ],
+        "en": [
+          "Scene"
+        ]
+      },
+      "value": {
+        "de": [
+          "Der Froschkönig – Szene 1: Am Brunnen"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Zweck"
+        ],
+        "en": [
+          "Purpose"
+        ]
+      },
+      "value": {
+        "de": [
+          "Viewer-Test: Varianten einer Szene ohne IIIF Content State (Presentation API 4.0)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "de": [
+          "Erzeugt mit"
+        ],
+        "en": [
+          "Generated with"
+        ]
+      },
+      "value": {
+        "none": [
+          "build_variants.py"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "requiredStatement": {
+    "label": {
+      "de": [
+        "Namensnennung"
+      ],
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "de": [
+        "Vorlagen: SKKG, digitale Sammlung (Fotos CC0). 3D-Modelle (CC0) – Bühne und Hintergründe: Katja Rempel; Marionette: Kai Jauslin; Requisiten: Rita Gautschy; GLAMhack 2026."
+      ],
+      "en": [
+        "Originals: SKKG digital collection (photos CC0). 3D models (CC0) – stage and backdrops: Katja Rempel; marionette: Kai Jauslin; stage objects: Rita Gautschy; GLAMhack 2026."
+      ]
+    }
+  },
+  "homepage": [
+    {
+      "id": "https://glamhack26-theatre.github.io/puppetshow/",
+      "type": "Text",
+      "label": {
+        "de": [
+          "Marionettentheater im Browser"
+        ],
+        "en": [
+          "Puppet theatre in the browser"
+        ]
+      },
+      "format": "text/html"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+      "type": "Scene",
+      "label": {
+        "de": [
+          "Licht: Morgenstimmung · Zuschauerblick"
+        ],
+        "en": [
+          "Lighting: Morning · Audience view"
+        ]
+      },
+      "backgroundColor": "#2B2B2B",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/stage",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Theaterbühne (SKKG 30717.1)"
+                ],
+                "en": [
+                  "Paper theatre stage (SKKG 30717.1)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/stage/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/stage_open.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Theaterbühne (SKKG 30717.1)"
+                    ],
+                    "en": [
+                      "Paper theatre stage (SKKG 30717.1)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/stage/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0214,
+                    "y": 0.5091,
+                    "z": 0.4004
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/backdrop",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Hintergrund: Seelandschaft"
+                ],
+                "en": [
+                  "Backdrop: Lake landscape"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/backdrop/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/models/backdrop_seelandschaft.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Hintergrund: Seelandschaft"
+                    ],
+                    "en": [
+                      "Backdrop: Lake landscape"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 180.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.9873,
+                    "y": 0.9873,
+                    "z": 0.9873
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/backdrop/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.6267,
+                    "z": -0.3672
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/01-kugel-38896-3",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Kugel"
+                ],
+                "en": [
+                  "Cannonball"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/01-kugel-38896-3/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Kugel_38896.3.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Kugel"
+                    ],
+                    "en": [
+                      "Cannonball"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.00022,
+                    "y": 0.0,
+                    "z": -0.00044
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 0.2,
+                    "y": 0.2,
+                    "z": 0.2
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/01-kugel-38896-3/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.2256,
+                    "y": 0.0,
+                    "z": 0.0893
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/marionette",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Marionette (SKKG 46154)"
+                ],
+                "en": [
+                  "Marionette (SKKG 46154)"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/marionette/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/export/marionette.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Marionette (SKKG 46154)"
+                    ],
+                    "en": [
+                      "Marionette (SKKG 46154)"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/marionette/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/camera-zuschauer",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/camera/zuschauer",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "de": [
+                    "Zuschauerblick"
+                  ],
+                  "en": [
+                    "Audience view"
+                  ]
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.4,
+                  "z": -0.1
+                },
+                "near": 0.01,
+                "far": 100.0,
+                "fieldOfView": 50.0
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/camera-zuschauer/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 1.9
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-room",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/light/morgen/room",
+                "type": "AmbientLight",
+                "label": {
+                  "de": [
+                    "Raumlicht (Morgenstimmung)"
+                  ],
+                  "en": [
+                    "Room light (Morning)"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.5,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                "type": "Scene"
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-front-left",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/light/morgen/front-left",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht links (Morgenstimmung)"
+                  ],
+                  "en": [
+                    "Front light left (Morning)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.8,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-front-left/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-front-right",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/light/morgen/front-right",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Vorderlicht rechts (Morgenstimmung)"
+                  ],
+                  "en": [
+                    "Front light right (Morning)"
+                  ]
+                },
+                "color": "#FFEFE1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.8,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 0.15,
+                  "z": 0.0
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-front-right/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.0,
+                    "y": 1.5642,
+                    "z": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-top",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/light/morgen/top",
+                "type": "DirectionalLight",
+                "label": {
+                  "de": [
+                    "Oberlicht (Morgenstimmung)"
+                  ],
+                  "en": [
+                    "Top light (Morning)"
+                  ]
+                },
+                "color": "#BFE0FF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.7,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-top/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 1.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-followspot",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/light/morgen/followspot",
+                "type": "SpotLight",
+                "label": {
+                  "de": [
+                    "Verfolger (Morgenstimmung)"
+                  ],
+                  "en": [
+                    "Follow spot (Morning)"
+                  ]
+                },
+                "color": "#FFE4CE",
+                "angle": 18.0,
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.1,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/marionette",
+                  "type": "Annotation"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1/anno/light-morgen-followspot/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-morgen-zuschauer/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.5,
+                    "y": 1.1,
+                    "z": 1.6
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

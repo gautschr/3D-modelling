@@ -1,0 +1,61 @@
+option,viewer,status,basis,date,note
+A,Aleph+UV,partly,code,2026-12-22,"first Scene only; others via `cv=`, no on-screen navigation, Ranges not shown"
+A,Kompakkt,no,code,2026-12-22,first Scene only
+A,Voyager,no,code,2026-12-22,all Scenes merged into one
+A,X_ITE,no,code,2026-12-22,first Scene only
+B,Aleph+UV,no,code,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
+B,Kompakkt,yes,code,2026-12-22,
+B,Voyager,yes,code,2026-12-22,
+B,X_ITE,yes,code,2026-12-22,Ambient/Directional/Spot used
+B·C,Aleph+UV,partly,code,2026-12-22,opens the first Manifest; others only via `m=N`
+B·C,Kompakkt,no,code,2026-12-22,rejects Collections
+B·C,Voyager,no,code,2026-12-22,Collections not read
+B·C,X_ITE,no,code,2026-12-22,rejects Collections
+C,Aleph+UV,no,code,2026-12-22,`start` not read
+C,Kompakkt,no,code,2026-12-22,`start` not read
+C,Voyager,no,code,2026-12-22,`start` not read; Scenes merged
+C,X_ITE,no,code,2026-12-22,`start` not read
+D,Aleph+UV,yes,code,2026-12-22,first non-hidden camera
+D,Kompakkt,yes,code,2026-12-22,first non-hidden camera
+D,Voyager,yes,code,2026-12-22,first non-hidden camera
+D,X_ITE,no,code,2026-12-22,manifest cameras not used as start view
+E,Aleph+UV,no,code,2026-12-22,lights ignored altogether
+E,Kompakkt,yes,code,2026-12-22,
+E,Voyager,yes,code,2026-12-22,
+E,X_ITE,no,code,2026-12-22,`hidden` ignored → all lights on
+F,Aleph+UV,partly,code,2026-12-22,"comment → camera works; `action` never read, lights ignored"
+F,Kompakkt,yes,code,2026-12-22,show/hide on lights; comment → camera
+F,Voyager,yes,code,2026-12-22,show/hide on lights; select camera via comment
+F,X_ITE,partly,code,2026-12-22,comment → camera only; `action` never read
+G,Aleph+UV,partly,code,2026-12-22,"first item only, no menu"
+G,Kompakkt,partly,code,2026-12-22,"first item only, no menu"
+G,Voyager,partly,code,2026-12-22,"first item only, no menu"
+G,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
+H,Aleph+UV,no,code,2026-12-22,lights ignored
+H,Kompakkt,partly,code,2026-12-22,"first item (Neutral) only, no menu"
+H,Voyager,partly,code,2026-12-22,"first item (Neutral) only, no menu"
+H,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
+I,Aleph+UV,no,code,2026-12-22,Scene bodies dropped
+I,Kompakkt,no,code,2026-12-22,nested Scenes not supported (warning)
+I,Voyager,no,code,2026-12-22,Scene bodies unsupported
+I,X_ITE,no,code,2026-12-22,Scene bodies unsupported
+I·ref,Aleph+UV,no,code,2026-12-22,"Scene bodies dropped, `start` not read"
+I·ref,Kompakkt,no,code,2026-12-22,first Scene only; nesting not supported
+I·ref,Voyager,no,code,2026-12-22,"Scenes merged, Scene bodies unsupported"
+I·ref,X_ITE,no,code,2026-12-22,first Scene only
+J,Aleph+UV,no,code,2026-12-22,no `duration`/auto-advance
+J,Kompakkt,no,code,2026-12-22,"first Scene only, no auto-advance"
+J,Voyager,no,code,2026-12-22,no `duration`/auto-advance; Scenes merged
+J,X_ITE,no,code,2026-12-22,no time support
+K,Aleph+UV,no,code,2026-12-22,"no time support, lights ignored"
+K,Kompakkt,yes,code,2026-12-22,"timeline from `duration`, `t=` on lights"
+K,Voyager,no,code,2026-12-22,`refinedBy` ignored → all lights on
+K,X_ITE,no,code,2026-12-22,`refinedBy` ignored → all lights on
+L,Aleph+UV,partly,code,2026-12-22,"first camera only, no menu"
+L,Kompakkt,yes,code,2026-12-22,camera Choice → dropdown
+L,Voyager,partly,code,2026-12-22,"first camera only, no menu"
+L,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
+M,Aleph+UV,no,code,2026-12-22,"`hidden` models rendered, `action` not read"
+M,Kompakkt,yes,code,2026-12-22,show/hide on models
+M,Voyager,no,code,2026-12-22,`hidden` models rendered; show/hide only for lights
+M,X_ITE,no,code,2026-12-22,`hidden` ignored → all four backdrops
