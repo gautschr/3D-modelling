@@ -1,69 +1,69 @@
 option,viewer,status,basis,date,note
-A,Aleph+UV,no,code,2026-12-22,first Scene only
-A,Kompakkt,no,code,2026-12-22,first Scene only
-A,Voyager,no,code,2026-12-22,first Scene only
-A,X_ITE,no,code,2026-12-22,first Scene only
-B,Aleph+UV,no,code,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
-B,Kompakkt,partly,code,2026-12-22,"dark red light, no spot"
-B,Voyager,partly,code,2026-12-22,"dark red light, no spot"
-B,X_ITE,partly,code,2026-12-22,"dark red light, no spot"
-B·C,Aleph+UV,partly,code,2026-12-22,opens the first Manifest
-B·C,Kompakkt,no,code,2026-12-22,rejects Collections - says not a IIIF Manifest
-B·C,Voyager,no,code,2026-12-22,Collections not read - failed to load document
-B·C,X_ITE,no,code,2026-12-22,rejects Collections - does not show anything
-C,Aleph+UV,no,code,2026-12-22,opens on neutral scene
-C,Kompakkt,no,code,2026-12-22,opens on neutral scene
-C,Voyager,yes,code,2026-12-22,opens on the Dramatic Scene
-C,X_ITE,no,code,2026-12-22,opens on neutral scene
-D,Aleph+UV,yes,code,2026-12-22,first non-hidden camera
-D,Kompakkt,yes,code,2026-12-22,first non-hidden camera
-D,Voyager,yes,code,2026-12-22,first non-hidden camera
-D,X_ITE,yes,code,2026-12-22,first non-hidden camera
-E,Aleph+UV,no,code,2026-12-22,lights ignored altogether
-E,Kompakkt,yes,code,2026-12-22,first light on
-E,Voyager,yes,code,2026-12-22,overbright - probably all lights on
-E,X_ITE,yes,code,2026-12-22,first light on
-F,Aleph+UV,partly,code,2026-12-22,"comment → camera works; `action` never read, lights ignored"
-F,Kompakkt,partly,code,2026-12-22,"show/hide on lights; comment → camera, positions not correct?"
-F,Voyager,no,code,2026-12-22,"comments shown - but only position changes when clicking, text not shown"
-F,X_ITE,partly,code,2026-12-22,comment → camera only; `action` never read
-G,Aleph+UV,partly,code,2026-12-22,"first item only, no menu"
-G,Kompakkt,partly,code,2026-12-22,"first item only, no menu"
-G,Voyager,partly,code,2026-12-22,"first item only, no menu"
-G,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
-H,Aleph+UV,no,code,2026-12-22,"first item (Neutral) only, no menu, lights ignored"
-H,Kompakkt,partly,code,2026-12-22,"first item (Neutral) only, no menu"
-H,Voyager,partly,code,2026-12-22,"first item (Neutral) only, no menu"
-H,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
-I,Aleph+UV,no,code,2026-12-22,"nothing visible - manifest cannot be loaded"
-I,Kompakkt,no,code,2026-12-22,"nothing visible"
-I,Voyager,no,code,2026-12-22,"nothing visible"
-I,X_ITE,no,code,2026-12-22,"nothing visible"
-I·ref,Aleph+UV,no,code,2026-12-22,"shows menu with scenes, clicking on them returns 404"
-I·ref,Kompakkt,no,code,2026-12-22,first Scene only; nesting not supported
-I·ref,Voyager,no,code,2026-12-22,"Scene 1 in dark red (Drama) light shown"
-I·ref,X_ITE,no,code,2026-12-22,first Scene only
-J,Aleph+UV,no,code,2026-12-22,no `duration`/auto-advance; Scene 1 shown
-J,Kompakkt,no,code,2026-12-22,"first Scene only, no auto-advance; duration exists"
-J,Voyager,no,code,2026-12-22,no `duration`/auto-advance; Scene 1 in dark red (Drama) light shown
-J,X_ITE,no,code,2026-12-22,no time support; blank white screen
-K,Aleph+UV,no,code,2026-12-22,"lights ignored, menu to move to next annotation"
-K,Kompakkt,yes,code,2026-12-22,"timeline from `duration`, `t=` on lights"
-K,Voyager,no,code,2026-12-22,`refinedBy` ignored → all lights on
-K,X_ITE,no,code,2026-12-22,first scene only
-L,Aleph+UV,partly,code,2026-12-22,"first camera only, no menu"
-L,Kompakkt,yes,code,2026-12-22,camera Choice → dropdown
-L,Voyager,partly,code,2026-12-22,"first camera only, no menu"
-L,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
-M,Aleph+UV,partly,code,2026-12-22,"`hidden` models rendered, `action` not read"
-M,Kompakkt,yes,code,2026-12-22,"show/hide on models, but seen from the back of the theatre"
-M,Voyager,no,code,2026-12-22,`hidden` models rendered; show/hide only for lights
-M,X_ITE,no,code,2026-12-22,`hidden` ignored → all four backdrops
-CS·url,Aleph+UV,no,code,2026-12-22,"empty viewer, loading infintely"
-CS·url,Kompakkt,no,code,2026-12-22,"empty viewer, loading infintely"
-CS·url,Voyager,no,code,2026-12-22,"failed to load Manifest"
-CS·url,X_ITE,no,code,2026-12-22,"other model shown, only `?manifest=` is read"
-CS·enc,Aleph+UV,no,code,2026-12-22,"empty viewer, loading infintely"
-CS·enc,Kompakkt,no,code,2026-12-22,"empty viewer, loading infintely"
-CS·enc,Voyager,no,code,2026-12-22,"failed to load Manifest"
-CS·enc,X_ITE,no,code,2026-12-22,"other model shown, only `?manifest=` is read"
+A,Aleph+UV,no,test,2026-12-22,first Scene only
+A,Kompakkt,no,test,2026-12-22,first Scene only
+A,Voyager,no,test,2026-12-22,first Scene only
+A,X_ITE,no,test,2026-12-22,first Scene only
+B,Aleph+UV,no,test,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
+B,Kompakkt,partly,test,2026-12-22,"dark red light, no spot"
+B,Voyager,partly,test,2026-12-22,"dark red light, no spot"
+B,X_ITE,partly,test,2026-12-22,"dark red light, no spot"
+B·C,Aleph+UV,partly,test,2026-12-22,opens the first Manifest
+B·C,Kompakkt,no,test,2026-12-22,rejects Collections - says not a IIIF Manifest
+B·C,Voyager,no,test,2026-12-22,Collections not read - failed to load document
+B·C,X_ITE,no,test,2026-12-22,rejects Collections - does not show anything
+C,Aleph+UV,no,test,2026-12-22,opens on neutral scene
+C,Kompakkt,no,test,2026-12-22,opens on neutral scene
+C,Voyager,yes,test,2026-12-22,opens on the Dramatic Scene
+C,X_ITE,no,test,2026-12-22,opens on neutral scene
+D,Aleph+UV,yes,test,2026-12-22,first non-hidden camera
+D,Kompakkt,yes,test,2026-12-22,first non-hidden camera
+D,Voyager,yes,test,2026-12-22,first non-hidden camera
+D,X_ITE,yes,test,2026-12-22,first non-hidden camera
+E,Aleph+UV,no,test,2026-12-22,lights ignored altogether
+E,Kompakkt,yes,test,2026-12-22,first light on
+E,Voyager,yes,test,2026-12-22,overbright - probably all lights on
+E,X_ITE,yes,test,2026-12-22,first light on
+F,Aleph+UV,partly,test,2026-12-22,"comment → camera works; `action` never read, lights ignored"
+F,Kompakkt,partly,test,2026-12-22,"show/hide on lights; comment → camera, positions not correct?"
+F,Voyager,no,test,2026-12-22,"comments shown - but only position changes when clicking, text not shown"
+F,X_ITE,partly,test,2026-12-22,comment → camera only; `action` never read
+G,Aleph+UV,partly,test,2026-12-22,"first item only, no menu"
+G,Kompakkt,partly,test,2026-12-22,"first item only, no menu"
+G,Voyager,partly,test,2026-12-22,"first item only, no menu"
+G,X_ITE,no,test,2026-12-22,`Choice` not parsed – scene blank
+H,Aleph+UV,no,test,2026-12-22,"first item (Neutral) only, no menu, lights ignored"
+H,Kompakkt,partly,test,2026-12-22,"first item (Neutral) only, no menu"
+H,Voyager,partly,test,2026-12-22,"first item (Neutral) only, no menu"
+H,X_ITE,no,test,2026-12-22,`Choice` not parsed – scene blank
+I,Aleph+UV,no,test,2026-12-22,"nothing visible - manifest cannot be loaded"
+I,Kompakkt,no,test,2026-12-22,"nothing visible"
+I,Voyager,no,test,2026-12-22,"nothing visible"
+I,X_ITE,no,test,2026-12-22,"nothing visible"
+I·ref,Aleph+UV,no,test,2026-12-22,"shows menu with scenes, clicking on them returns 404"
+I·ref,Kompakkt,no,test,2026-12-22,first Scene only; nesting not supported
+I·ref,Voyager,no,test,2026-12-22,"Scene 1 in dark red (Drama) light shown"
+I·ref,X_ITE,no,test,2026-12-22,first Scene only
+J,Aleph+UV,no,test,2026-12-22,no `duration`/auto-advance; Scene 1 shown
+J,Kompakkt,no,test,2026-12-22,"first Scene only, no auto-advance; duration exists"
+J,Voyager,no,test,2026-12-22,no `duration`/auto-advance; Scene 1 in dark red (Drama) light shown
+J,X_ITE,no,test,2026-12-22,no time support; blank white screen
+K,Aleph+UV,no,test,2026-12-22,"lights ignored, menu to move to next annotation"
+K,Kompakkt,yes,test,2026-12-22,"timeline from `duration`, `t=` on lights"
+K,Voyager,no,test,2026-12-22,`refinedBy` ignored → all lights on
+K,X_ITE,no,test,2026-12-22,first scene only
+L,Aleph+UV,partly,test,2026-12-22,"first camera only, no menu"
+L,Kompakkt,yes,test,2026-12-22,camera Choice → dropdown
+L,Voyager,partly,test,2026-12-22,"first camera only, no menu"
+L,X_ITE,no,test,2026-12-22,`Choice` not parsed – scene blank
+M,Aleph+UV,partly,test,2026-12-22,"`hidden` models rendered, `action` not read"
+M,Kompakkt,yes,test,2026-12-22,"show/hide on models, but seen from the back of the theatre"
+M,Voyager,no,test,2026-12-22,`hidden` models rendered; show/hide only for lights
+M,X_ITE,no,test,2026-12-22,`hidden` ignored → all four backdrops
+CS·url,Aleph+UV,no,test,2026-12-22,"empty viewer, loading infinitely"
+CS·url,Kompakkt,no,test,2026-12-22,"empty viewer, loading infinitely"
+CS·url,Voyager,no,test,2026-12-22,"failed to load Manifest"
+CS·url,X_ITE,no,test,2026-12-22,"other model shown, only `?manifest=` is read"
+CS·enc,Aleph+UV,no,test,2026-12-22,"empty viewer, loading infinitely"
+CS·enc,Kompakkt,no,test,2026-12-22,"empty viewer, loading infinitely"
+CS·enc,Voyager,no,test,2026-12-22,"failed to load Manifest"
+CS·enc,X_ITE,no,test,2026-12-22,"other model shown, only `?manifest=` is read"

@@ -13,23 +13,23 @@ Lighting moods are the app's four built-in light scenes (`src/stage/lighting.ts`
 
 | Option | Aleph+UV | Kompakkt | Voyager | X_ITE |
 |---|---|---|---|---|
-| **A** Several Scenes + Ranges | ⚠️ code – first Scene only; others via `cv=`, no on-screen navigation, Ranges not shown | ❌ code – first Scene only | ❌ code – all Scenes merged into one | ❌ code – first Scene only |
-| **B** One Manifest per setting | ❌ code – geometry fine, but manifest lights are ignored (own environment light) | ✅ code | ✅ code | ✅ code – Ambient/Directional/Spot used |
-| **B·C** Collection of the setting Manifests | ⚠️ code – opens the first Manifest; others only via `m=N` | ❌ code – rejects Collections | ❌ code – Collections not read | ❌ code – rejects Collections |
-| **C** `start` on a Scene | ❌ code – `start` not read | ❌ code – `start` not read | ❌ code – `start` not read; Scenes merged | ❌ code – `start` not read |
-| **D** `hidden` on cameras | ✅ code – first non-hidden camera | ✅ code – first non-hidden camera | ✅ code – first non-hidden camera | ❌ code – manifest cameras not used as start view |
-| **E** `hidden` on lights | ❌ code – lights ignored altogether | ✅ code | ✅ code | ❌ code – `hidden` ignored → all lights on |
-| **F** Activating annotations | ⚠️ code – comment → camera works; `action` never read, lights ignored | ✅ code – show/hide on lights; comment → camera | ✅ code – show/hide on lights; select camera via comment | ⚠️ code – comment → camera only; `action` never read |
-| **G** `Choice` of models | ⚠️ code – first item only, no menu | ⚠️ code – first item only, no menu | ⚠️ code – first item only, no menu | ❌ code – `Choice` not parsed – scene probably blank |
-| **H** `Choice` of lights | ❌ code – lights ignored | ⚠️ code – first item (Neutral) only, no menu | ⚠️ code – first item (Neutral) only, no menu | ❌ code – `Choice` not parsed – scene probably blank |
-| **I** Scene in Scene, embedded + `exclude` | ❌ code – Scene bodies dropped | ❌ code – nested Scenes not supported (warning) | ❌ code – Scene bodies unsupported | ❌ code – Scene bodies unsupported |
-| **I·ref** Scene in Scene by reference + Range `sequence` | ❌ code – Scene bodies dropped, `start` not read | ❌ code – first Scene only; nesting not supported | ❌ code – Scenes merged, Scene bodies unsupported | ❌ code – first Scene only |
-| **J** `duration` + `auto-advance` | ❌ code – no `duration`/auto-advance | ❌ code – first Scene only, no auto-advance | ❌ code – no `duration`/auto-advance; Scenes merged | ❌ code – no time support |
-| **K** Timed lights in one Scene | ❌ code – no time support, lights ignored | ✅ code – timeline from `duration`, `t=` on lights | ❌ code – `refinedBy` ignored → all lights on | ❌ code – `refinedBy` ignored → all lights on |
-| **L** `Choice` of cameras | ⚠️ code – first camera only, no menu | ✅ code – camera Choice → dropdown | ⚠️ code – first camera only, no menu | ❌ code – `Choice` not parsed – scene probably blank |
-| **M** Activating show/hide on models | ❌ code – `hidden` models rendered, `action` not read | ✅ code – show/hide on models | ❌ code – `hidden` models rendered; show/hide only for lights | ❌ code – `hidden` ignored → all four backdrops |
-| **CS·url** Content State as a URL | ❌ code – a URL value is taken as a manifest URL | ❌ code – no `iiif-content` parameter (only `manifest`/`document`) | ❌ code – fetched, but accepted only if `type` is Manifest | ❌ code – only `?manifest=` is read |
-| **CS·enc** Content State encoded | ❌ code – decodes, but handles only Canvas targets; a Scene target loads no manifest | ❌ code – no `iiif-content` parameter | ❌ code – no base64url decoding | ❌ code – only `?manifest=` is read |
+| **A** Several Scenes + Ranges | ❌ test – first Scene only | ❌ test – first Scene only | ❌ test – first Scene only | ❌ test – first Scene only |
+| **B** One Manifest per setting | ❌ test – geometry fine, but manifest lights are ignored (own environment light) | ⚠️ test – dark red light, no spot | ⚠️ test – dark red light, no spot | ⚠️ test – dark red light, no spot |
+| **B·C** Collection of the setting Manifests | ⚠️ test – opens the first Manifest | ❌ test – rejects Collections - says not a IIIF Manifest | ❌ test – Collections not read - failed to load document | ❌ test – rejects Collections - does not show anything |
+| **C** `start` on a Scene | ❌ test – opens on neutral scene | ❌ test – opens on neutral scene | ✅ test – opens on the Dramatic Scene | ❌ test – opens on neutral scene |
+| **D** `hidden` on cameras | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera |
+| **E** `hidden` on lights | ❌ test – lights ignored altogether | ✅ test – first light on | ✅ test – overbright - probably all lights on | ✅ test – first light on |
+| **F** Activating annotations | ⚠️ test – comment → camera works; `action` never read, lights ignored | ⚠️ test – show/hide on lights; comment → camera, positions not correct? | ❌ test – comments shown - but only position changes when clicking, text not shown | ⚠️ test – comment → camera only; `action` never read |
+| **G** `Choice` of models | ⚠️ test – first item only, no menu | ⚠️ test – first item only, no menu | ⚠️ test – first item only, no menu | ❌ test – `Choice` not parsed – scene blank |
+| **H** `Choice` of lights | ❌ test – first item (Neutral) only, no menu, lights ignored | ⚠️ test – first item (Neutral) only, no menu | ⚠️ test – first item (Neutral) only, no menu | ❌ test – `Choice` not parsed – scene blank |
+| **I** Scene in Scene, embedded + `exclude` | ❌ test – nothing visible - manifest cannot be loaded | ❌ test – nothing visible | ❌ test – nothing visible | ❌ test – nothing visible |
+| **I·ref** Scene in Scene by reference + Range `sequence` | ❌ test – shows menu with scenes, clicking on them returns 404 | ❌ test – first Scene only; nesting not supported | ❌ test – Scene 1 in dark red (Drama) light shown | ❌ test – first Scene only |
+| **J** `duration` + `auto-advance` | ❌ test – no `duration`/auto-advance; Scene 1 shown | ❌ test – first Scene only, no auto-advance; duration exists | ❌ test – no `duration`/auto-advance; Scene 1 in dark red (Drama) light shown | ❌ test – no time support; blank white screen |
+| **K** Timed lights in one Scene | ❌ test – lights ignored, menu to move to next annotation | ✅ test – timeline from `duration`, `t=` on lights | ❌ test – `refinedBy` ignored → all lights on | ❌ test – first scene only |
+| **L** `Choice` of cameras | ⚠️ test – first camera only, no menu | ✅ test – camera Choice → dropdown | ⚠️ test – first camera only, no menu | ❌ test – `Choice` not parsed – scene blank |
+| **M** Activating show/hide on models | ⚠️ test – `hidden` models rendered, `action` not read | ✅ test – show/hide on models, but seen from the back of the theatre | ❌ test – `hidden` models rendered; show/hide only for lights | ❌ test – `hidden` ignored → all four backdrops |
+| **CS·url** Content State as a URL | ❌ test – empty viewer, loading infinitely | ❌ test – empty viewer, loading infinitely | ❌ test – failed to load Manifest | ❌ test – other model shown, only `?manifest=` is read |
+| **CS·enc** Content State encoded | ❌ test – empty viewer, loading infinitely | ❌ test – empty viewer, loading infinitely | ❌ test – failed to load Manifest | ❌ test – other model shown, only `?manifest=` is read |
 
 Builds read for the *code* results:
 
