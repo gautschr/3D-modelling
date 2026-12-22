@@ -36,6 +36,7 @@ from build_manifests import (  # noqa: E402
     SPOT_BAR,
     Builder,
     bounds,
+    content_state_encode,
     kelvin_hex,
     lang,
     meta,
@@ -231,8 +232,8 @@ class Variants:
         write(self.out / "variants" / f"{name}.json", order(m))
         return url
 
-    def row(self, key, name, title, feature, expect, fail, cv=None):
-        self.rows.append((key, name, title, feature, expect, fail, cv))
+    def row(self, key, name, title, feature, expect, fail, cv=None, iiif_content=None):
+        self.rows.append((key, name, title, feature, expect, fail, cv, iiif_content))
 
     def sid(self, name, n=1):
         return f"{VBASE}{name}/scene/{n}"
@@ -534,6 +535,26 @@ class Variants:
         self.row("M", name, "Activating show/hide on models", "4 backdrop models, 3 `hidden`; comments with `activating` hide/show",
                  "lake landscape at the start; clicking «Backdrop: Inside the castle» swaps the backdrop", "all four backdrops at once (`hidden` on models ignored), or clicking changes nothing", cv=0)
 
+    def v14_content_state(self):
+        """A Content State that points to the Dramatic Scene (Scene 4) of v01-scenes, as a file URL and encoded."""
+        manifest_url = f"{VBASE}v01-scenes.json"
+        scene_id = self.sid("v01-scenes", 4)
+        name = "cs-dramatisch"
+        url = f"{VBASE}{name}.json"
+        cs = {
+            "@context": CONTEXT,
+            "id": url,
+            "type": "Annotation",
+            "motivation": ["contentState"],
+            "label": lang(f"{self.play_name}, Szene {SCENE_NO}: Licht Dramatisch", f"{self.play_name}, scene {SCENE_NO}: Dramatic lighting"),
+            "target": {"id": scene_id, "type": "Scene", "partOf": [{"id": manifest_url, "type": "Manifest"}]},
+        }
+        write(self.out / "variants" / f"{name}.json", cs)
+        expect = "the Dramatic Scene (Scene 4 of v01-scenes: dark, red) opens"
+        fail = "error, empty viewer, or Scene 1 (Neutral)"
+        self.row("CS·url", name, "Content State as a URL", "`iiif-content` = URL of a Content State annotation (target: Scene 4 with `partOf` Manifest)", expect, fail, iiif_content=url)
+        self.row("CS·enc", name, "Content State encoded", "`iiif-content` = the same annotation, base64url-encoded (Content State 1.0, section 6)", expect, fail, iiif_content=content_state_encode(cs))
+
     # ------------------------------------------------------------ README
     def readme(self):
         res_path = self.out / "variants" / "results.csv"
@@ -548,6 +569,13 @@ class Variants:
         with res_path.open(encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 results[(row["option"], row["viewer"])] = row
+        missing = [(key, v) for key, *_ in self.rows for v in VIEWERS if (key, v) not in results]
+        if missing:
+            with res_path.open("a", newline="", encoding="utf-8") as f:
+                w = csv.writer(f)
+                for key, v in missing:
+                    w.writerow([key, v, "?", "", "", ""])
+                    results[(key, v)] = {"status": "?"}
         icon = {"yes": "✅", "partly": "⚠️", "no": "❌", "?": "❓", "": "❓"}
 
         def enc(u):
@@ -583,8 +611,16 @@ class Variants:
             L.append(f"| **{key}** {title} | " + " | ".join(cells) + " |")
         L += ["", "Builds read for the *code* results:", ""] + [f"- **{v}**: {b}" for v, b in VIEWER_BUILDS.items()]
         L += ["", "## The test manifests", "", "| Option | Manifest | Spec feature | Pass: you should see | If it fails | Open |", "|---|---|---|---|---|---|"]
-        for key, name, title, feature, expect, fail, cv in self.rows:
+        for key, name, title, feature, expect, fail, cv, cs in self.rows:
             url = f"{VBASE}{name}.json"
+            if cs:  # straight to each viewer: Manifestival passes iiif-content on as a manifest URL
+                v = enc(cs)
+                links = [f"[Aleph+UV](https://morphosource.github.io/universalviewer/uv.html#?iiif-content={v})",
+                         f"[Kompakkt](https://kompakkt.github.io/Viewer/?locale=en&standalone=true&iiif-content={v})",
+                         f"[Voyager](https://smithsonian.github.io/voyager-dev/iiif/iiif_demo.html?iiif-content={v})",
+                         f"[X_ITE](https://www.kshell.com/pages/iiif3d/x_ite/view/index.html?iiif-content={v})"]
+                L.append(f"| **{key}** {title} | [{name}.json]({name}.json) | {feature} | {expect} | {fail} | {' · '.join(links)} |")
+                continue
             links = [f"[Manifestival](https://morphosource.github.io/manifestival/?iiif-content={enc(url)})",
                      f"[Voyager](https://smithsonian.github.io/voyager-dev/iiif/iiif_demo.html?iiif-content={enc(url)})"]
             if cv is not None:
@@ -593,6 +629,8 @@ class Variants:
         L += [
             "",
             "Reference for B: `v02-neutral-zuschauer.json` (Neutral, audience view) is what D, E, F, G and H should look like at the start.",
+            "",
+            "The Content State tests (CS) link straight to each viewer: Manifestival takes an `iiif-content` value as a manifest URL (or a `data:` manifest) and passes it on as a manifest, so a Content State never reaches the viewer as one.",
             "",
             "## Not covered",
             "",
@@ -610,7 +648,7 @@ class Variants:
 
     def run(self):
         for f in (self.v01_scenes, self.v02_manifest_per_setting, self.v03_start, self.v04_hidden_cameras, self.v05_hidden_lights, self.v06_activating,
-                  self.v07_choice_backdrop, self.v08_choice_lights, self.v09_nested, self.v10_timed_scenes, self.v11_timed_lights, self.v12_choice_camera, self.v13_activating_backdrop):
+                  self.v07_choice_backdrop, self.v08_choice_lights, self.v09_nested, self.v10_timed_scenes, self.v11_timed_lights, self.v12_choice_camera, self.v13_activating_backdrop, self.v14_content_state):
             f()
         self.readme()
 

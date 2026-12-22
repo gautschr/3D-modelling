@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/cs-dramatisch.json",
+  "type": "Annotation",
+  "motivation": [
+    "contentState"
+  ],
+  "label": {
+    "de": [
+      "Der Froschkönig, Szene 1: Licht Dramatisch"
+    ],
+    "en": [
+      "Der Froschkönig, scene 1: Dramatic lighting"
+    ]
+  },
+  "target": {
+    "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v01-scenes/scene/4",
+    "type": "Scene",
+    "partOf": [
+      {
+        "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v01-scenes.json",
+        "type": "Manifest"
+      }
+    ]
+  }
+}
