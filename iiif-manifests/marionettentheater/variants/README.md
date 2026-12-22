@@ -17,9 +17,9 @@ Lighting moods are the app's four built-in light scenes (`src/stage/lighting.ts`
 | **B** One Manifest per setting | ❌ test – geometry fine, but manifest lights are ignored (own environment light) | ⚠️ test – dark red light, missing spot? | ⚠️ test – dark red light, missing spot? | ⚠️ test – dark red light, missing spot? |
 | **B·C** Collection of the setting Manifests | ⚠️ test – opens the first Manifest | ❌ test – rejects Collections - says not a IIIF Manifest | ❌ test – Collections not read - failed to load document | ❌ test – rejects Collections - does not show anything |
 | **C** `start` on a Scene | ❌ test – opens on neutral scene | ❌ test – opens on neutral scene | ❌ test – stacks all four | ❌ test – opens on neutral scene |
-| **C2** `start` on a non-red Scene | ❓ | ❓ | ❓ | ❓ |
-| **B·spot** Bright spot, `lookAt` Annotation | ❓ | ❓ | ❓ | ❓ |
-| **B·spot·pt** Bright spot, `lookAt` point | ❓ | ❓ | ❓ | ❓ |
+| **C2** `start` on a non-red Scene | ❌ test – opens on neutral scene | ❌ test – opens on neutral scene | ❌ test – opens on dark red (Dramatic) scene, stacks all | ❌ test – opens on neutral scene |
+| **B·spot** Bright spot, `lookAt` Annotation | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot |
+| **B·spot·pt** Bright spot, `lookAt` point | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot | ❌ test – no spot |
 | **D** `hidden` on cameras | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera | ✅ test – first non-hidden camera |
 | **E** `hidden` on lights | ❌ test – lights ignored altogether | ✅ test – first light on | ⚠️ test – overbright - probably all lights on | ✅ test – first light on |
 | **F** Activating annotations | ⚠️ test – comment → camera works; `action` never read, lights ignored | ⚠️ test – show/hide on lights; comment → camera, positions not correct? | ❌ test – comments shown - but only position changes when clicking, text not shown | ⚠️ test – comment → camera only; `action` never read |
