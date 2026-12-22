@@ -30,40 +30,40 @@ F,X_ITE,partly,code,2026-12-22,comment → camera only; `action` never read
 G,Aleph+UV,partly,code,2026-12-22,"first item only, no menu"
 G,Kompakkt,partly,code,2026-12-22,"first item only, no menu"
 G,Voyager,partly,code,2026-12-22,"first item only, no menu"
-G,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
-H,Aleph+UV,no,code,2026-12-22,lights ignored
+G,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
+H,Aleph+UV,no,code,2026-12-22,"first item (Neutral) only, no menu, lights ignored"
 H,Kompakkt,partly,code,2026-12-22,"first item (Neutral) only, no menu"
 H,Voyager,partly,code,2026-12-22,"first item (Neutral) only, no menu"
-H,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
-I,Aleph+UV,no,code,2026-12-22,Scene bodies dropped
-I,Kompakkt,no,code,2026-12-22,nested Scenes not supported (warning)
-I,Voyager,no,code,2026-12-22,Scene bodies unsupported
-I,X_ITE,no,code,2026-12-22,Scene bodies unsupported
-I·ref,Aleph+UV,no,code,2026-12-22,"Scene bodies dropped, `start` not read"
+H,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
+I,Aleph+UV,no,code,2026-12-22,"nothing visible - manifest cannot be loaded"
+I,Kompakkt,no,code,2026-12-22,"nothing visible"
+I,Voyager,no,code,2026-12-22,"nothing visible"
+I,X_ITE,no,code,2026-12-22,"nothing visible"
+I·ref,Aleph+UV,no,code,2026-12-22,"shows menu with scenes, clicking on them returns 404"
 I·ref,Kompakkt,no,code,2026-12-22,first Scene only; nesting not supported
-I·ref,Voyager,no,code,2026-12-22,"Scenes merged, Scene bodies unsupported"
+I·ref,Voyager,no,code,2026-12-22,"Scene 1 in dark red (Drama) light shown"
 I·ref,X_ITE,no,code,2026-12-22,first Scene only
-J,Aleph+UV,no,code,2026-12-22,no `duration`/auto-advance
-J,Kompakkt,no,code,2026-12-22,"first Scene only, no auto-advance"
-J,Voyager,no,code,2026-12-22,no `duration`/auto-advance; Scenes merged
-J,X_ITE,no,code,2026-12-22,no time support
-K,Aleph+UV,no,code,2026-12-22,"no time support, lights ignored"
+J,Aleph+UV,no,code,2026-12-22,no `duration`/auto-advance; Scene 1 shown
+J,Kompakkt,no,code,2026-12-22,"first Scene only, no auto-advance; duration exists"
+J,Voyager,no,code,2026-12-22,no `duration`/auto-advance; Scene 1 in dark red (Drama) light shown
+J,X_ITE,no,code,2026-12-22,no time support; blank white screen
+K,Aleph+UV,no,code,2026-12-22,"lights ignored, menu to move to next annotation"
 K,Kompakkt,yes,code,2026-12-22,"timeline from `duration`, `t=` on lights"
 K,Voyager,no,code,2026-12-22,`refinedBy` ignored → all lights on
-K,X_ITE,no,code,2026-12-22,`refinedBy` ignored → all lights on
+K,X_ITE,no,code,2026-12-22,first scene only
 L,Aleph+UV,partly,code,2026-12-22,"first camera only, no menu"
 L,Kompakkt,yes,code,2026-12-22,camera Choice → dropdown
 L,Voyager,partly,code,2026-12-22,"first camera only, no menu"
-L,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene probably blank
-M,Aleph+UV,no,code,2026-12-22,"`hidden` models rendered, `action` not read"
-M,Kompakkt,yes,code,2026-12-22,show/hide on models
+L,X_ITE,no,code,2026-12-22,`Choice` not parsed – scene blank
+M,Aleph+UV,partly,code,2026-12-22,"`hidden` models rendered, `action` not read"
+M,Kompakkt,yes,code,2026-12-22,"show/hide on models, but seen from the back of the theatre"
 M,Voyager,no,code,2026-12-22,`hidden` models rendered; show/hide only for lights
 M,X_ITE,no,code,2026-12-22,`hidden` ignored → all four backdrops
-CS·url,Aleph+UV,no,code,2026-12-22,a URL value is taken as a manifest URL
-CS·url,Kompakkt,no,code,2026-12-22,no `iiif-content` parameter (only `manifest`/`document`)
-CS·url,Voyager,no,code,2026-12-22,"fetched, but accepted only if `type` is Manifest"
-CS·url,X_ITE,no,code,2026-12-22,only `?manifest=` is read
-CS·enc,Aleph+UV,no,code,2026-12-22,"decodes, but handles only Canvas targets; a Scene target loads no manifest"
-CS·enc,Kompakkt,no,code,2026-12-22,no `iiif-content` parameter
-CS·enc,Voyager,no,code,2026-12-22,no base64url decoding
-CS·enc,X_ITE,no,code,2026-12-22,only `?manifest=` is read
+CS·url,Aleph+UV,no,code,2026-12-22,"empty viewer, loading infintely"
+CS·url,Kompakkt,no,code,2026-12-22,"empty viewer, loading infintely"
+CS·url,Voyager,no,code,2026-12-22,"failed to load Manifest"
+CS·url,X_ITE,no,code,2026-12-22,"other model shown, only `?manifest=` is read"
+CS·enc,Aleph+UV,no,code,2026-12-22,"empty viewer, loading infintely"
+CS·enc,Kompakkt,no,code,2026-12-22,"empty viewer, loading infintely"
+CS·enc,Voyager,no,code,2026-12-22,"failed to load Manifest"
+CS·enc,X_ITE,no,code,2026-12-22,"other model shown, only `?manifest=` is read"
