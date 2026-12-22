@@ -273,9 +273,9 @@
                 "transform": [
                   {
                     "type": "TranslateTransform",
-                    "x": 0.00022,
-                    "y": 0.0,
-                    "z": -0.00044
+                    "x": 0.00014,
+                    "y": -3e-05,
+                    "z": -0.00034
                   },
                   {
                     "type": "ScaleTransform",
@@ -295,9 +295,139 @@
                 "selector": [
                   {
                     "type": "PointSelector",
-                    "x": 0.2256,
+                    "x": 0.3133,
                     "y": 0.0,
-                    "z": 0.0893
+                    "z": 0.1928
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/02-brunnen",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Brunnen"
+                ],
+                "en": [
+                  "Fountain"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/02-brunnen/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Brunnen.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Brunnen"
+                    ],
+                    "en": [
+                      "Fountain"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": -0.02329,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": -1.9,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/02-brunnen/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.366,
+                    "y": 0.0,
+                    "z": -0.0261
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/03-frosch-49790",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "de": [
+                  "Frosch"
+                ],
+                "en": [
+                  "Pair of animal figures: frog"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/03-frosch-49790/body",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/GLAMhack26-theatre/puppetshow/main/assets/digital.skkg.ch/requisits/Frosch_49790_v3.glb",
+                  "type": "Model",
+                  "label": {
+                    "de": [
+                      "Frosch"
+                    ],
+                    "en": [
+                      "Pair of animal figures: frog"
+                    ]
+                  },
+                  "format": "model/gltf-binary"
+                },
+                "transform": [
+                  {
+                    "type": "TranslateTransform",
+                    "x": 0.0002,
+                    "y": 0.00443,
+                    "z": 0.00032
+                  },
+                  {
+                    "type": "ScaleTransform",
+                    "x": 6.0,
+                    "y": 6.0,
+                    "z": 6.0
+                  },
+                  {
+                    "type": "RotateTransform",
+                    "x": 0.0,
+                    "y": 12.7,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1/anno/03-frosch-49790/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/variants/v02-neutral-szene/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.366,
+                    "y": 0.0,
+                    "z": -0.1415
                   }
                 ]
               }
