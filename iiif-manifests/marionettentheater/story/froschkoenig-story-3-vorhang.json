@@ -45,7 +45,7 @@
       },
       "value": {
         "de": [
-          "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Vorhangmusik)"
+          "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Applaus)"
         ]
       }
     },
@@ -75,7 +75,7 @@
       },
       "value": {
         "none": [
-          "Oda Klonk, «Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)», CC BY-NC-ND 3.0, https://archive.org/details/OdaKlonkEinHausDasKlingt"
+          "Amada44, «Sound Effects – Applause after a concert», CC0 1.0, https://commons.wikimedia.org/wiki/File:Sound_Effects_-_Applause_after_a_concert.ogg"
         ]
       }
     },
@@ -501,50 +501,40 @@
               }
             },
             {
-              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/audio-curtain",
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/anno/audio-applause",
               "type": "Annotation",
               "motivation": [
                 "painting"
               ],
               "label": {
                 "de": [
-                  "Vorhangmusik der App (Oda Klonk, «Eröffnung»)"
+                  "Applaus"
                 ],
                 "en": [
-                  "The app's curtain music (Oda Klonk, «Eröffnung»)"
+                  "Applause"
                 ]
               },
               "body": {
-                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/audio/curtain",
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/audio/applause",
                 "type": "AmbientAudio",
                 "label": {
                   "de": [
-                    "Vorhangmusik der App (Oda Klonk, «Eröffnung»)"
+                    "Applaus"
                   ],
                   "en": [
-                    "The app's curtain music (Oda Klonk, «Eröffnung»)"
+                    "Applause"
                   ]
                 },
                 "source": {
-                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/marionettentheater/story/froschkoenig-story-3-vorhang/scene/1/audio/curtain/source",
-                  "type": "SpecificResource",
-                  "source": {
-                    "id": "https://archive.org/download/OdaKlonkEinHausDasKlingt/OdaKlonk_Ein%20Haus%20das%20klingt.mp3",
-                    "type": "Audio",
-                    "format": "audio/mpeg",
-                    "label": {
-                      "none": [
-                        "Oda Klonk: Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)"
-                      ]
-                    },
-                    "rights": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+                  "id": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Sound_Effects_-_Applause_after_a_concert.ogg/Sound_Effects_-_Applause_after_a_concert.ogg.mp3",
+                  "type": "Audio",
+                  "format": "audio/mpeg",
+                  "label": {
+                    "none": [
+                      "Amada44: Sound Effects – Applause after a concert"
+                    ]
                   },
-                  "selector": [
-                    {
-                      "type": "FragmentSelector",
-                      "value": "t=38,51"
-                    }
-                  ]
+                  "rights": "http://creativecommons.org/publicdomain/zero/1.0/"
                 },
                 "volume": {
                   "type": "Quantity",

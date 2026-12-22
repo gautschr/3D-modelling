@@ -3,14 +3,14 @@
 The sequence:
   1. Scene 1 «Am Brunnen» with a follow spot on the marionette and the frog recording.
   2. Scene 2 «Im Schloss».
-  3. The theatre with the red main curtain lowered and the app's curtain sound.
+  3. The theatre with the red main curtain lowered and applause.
 
 Packaging A: one Manifest with three Scenes; a Range lists them as the menu.
 Packaging B: one Manifest per Scene; a Collection lists them as the menu.
 
 Scenes 1 and 2 are taken from plays/froschkoenig.json (written by build_manifests.py), so that
-script must run first. Audio is streamed from archive.org, as in the app (src/audio/ambient.ts,
-assets/sounds/archive.json); nothing is copied or cut.
+script must run first. Audio is streamed, not copied: the frogs from archive.org, as in the app
+(src/audio/ambient.ts, assets/sounds/archive.json), the applause from Wikimedia Commons.
 
 Output: <out>/story/*.json, <out>/story/README.md (with the results matrix read from
 <out>/story/results.csv, created once and then only read), <out>/models/stage_closed.glb and
@@ -56,15 +56,14 @@ FROGS = {
     "licence": "CC BY-NC-SA 3.0",
     "page": "https://archive.org/details/Bigfrogs",
 }
-CURTAIN_SOUND = {
-    "url": "https://archive.org/download/OdaKlonkEinHausDasKlingt/" + urllib.parse.quote("OdaKlonk_Ein Haus das klingt.mp3"),
-    "title": "Ein Haus das klingt (excerpt «Eröffnung», 38–51 s)",
-    "creator": "Oda Klonk",
-    "rights": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-    "licence": "CC BY-NC-ND 3.0",
-    "page": "https://archive.org/details/OdaKlonkEinHausDasKlingt",
-    "start": 38,
-    "end": 51,
+# Wikimedia Commons, CC0 (the app has no applause; the mp3 transcode, because not every browser decodes Ogg Vorbis)
+APPLAUSE = {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Sound_Effects_-_Applause_after_a_concert.ogg/Sound_Effects_-_Applause_after_a_concert.ogg.mp3",
+    "title": "Sound Effects – Applause after a concert",
+    "creator": "Amada44",
+    "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "licence": "CC0 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sound_Effects_-_Applause_after_a_concert.ogg",
 }
 
 # Follow spot of scene 1: the brightest valid value (the schema caps `relative` at 1.0), a narrow cone,
@@ -86,11 +85,8 @@ def quantity(v):
     return {"type": "Quantity", "quantityValue": r(v, 3), "unit": "relative"}
 
 
-def audio_source(s, fragment_id=None):
-    src = {"id": s["url"], "type": "Audio", "format": "audio/mpeg", "label": lang(none=f"{s['creator']}: {s['title']}"), "rights": s["rights"]}
-    if not fragment_id:
-        return src
-    return {"id": fragment_id, "type": "SpecificResource", "source": src, "selector": [{"type": "FragmentSelector", "value": f"t={s['start']},{s['end']}"}]}
+def audio_source(s):
+    return {"id": s["url"], "type": "Audio", "format": "audio/mpeg", "label": lang(none=f"{s['creator']}: {s['title']}"), "rights": s["rights"]}
 
 
 def ambient_audio(sid, key, label, source, volume, loop=False):
@@ -165,8 +161,8 @@ class Story:
         brunnen = self.play["items"][0]
         old = brunnen["id"]
         keep = [a for a in brunnen["items"][0]["items"] if a["id"].rsplit("/", 1)[-1] in ("camera", "light-room", "light-front-left", "light-front-right", "light-top")]
-        label = lang("Vorhangmusik der App (Oda Klonk, «Eröffnung»)", "The app's curtain music (Oda Klonk, «Eröffnung»)")
-        annos = [stage, curtain] + rebase(copy.deepcopy(keep), old, sid) + [ambient_audio(sid, "curtain", label, audio_source(CURTAIN_SOUND, f"{sid}/audio/curtain/source"), 0.6)]
+        label = lang("Applaus", "Applause")
+        annos = [stage, curtain] + rebase(copy.deepcopy(keep), old, sid) + [ambient_audio(sid, "applause", label, audio_source(APPLAUSE), 0.6)]
         sc = {k: v for k, v in brunnen.items() if k not in ("id", "label", "items", "annotations")}
         return {"id": sid, "type": "Scene", "label": lang("3 · Vorhang", "3 · Curtain")} | sc | {"items": [{"id": f"{sid}/page/1", "type": "AnnotationPage", "items": annos}]}
 
@@ -176,9 +172,9 @@ class Story:
     def metadata(self):
         return [
             meta("Stück", "Play", "Der Froschkönig"),
-            meta("Ablauf", "Sequence", "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Vorhangmusik)"),
+            meta("Ablauf", "Sequence", "1. Am Brunnen (Verfolger, Froschquaken) · 2. Im Schloss · 3. Vorhang (Applaus)"),
             meta("Ton 1", "Sound 1", f"{FROGS['creator']}, «{FROGS['title']}», {FROGS['licence']}, {FROGS['page']}", "none"),
-            meta("Ton 2", "Sound 2", f"{CURTAIN_SOUND['creator']}, «{CURTAIN_SOUND['title']}», {CURTAIN_SOUND['licence']}, {CURTAIN_SOUND['page']}", "none"),
+            meta("Ton 2", "Sound 2", f"{APPLAUSE['creator']}, «{APPLAUSE['title']}», {APPLAUSE['licence']}, {APPLAUSE['page']}", "none"),
             meta("Erzeugt mit", "Generated with", "build_story.py", "none"),
         ]
 
@@ -197,8 +193,8 @@ class Story:
         ref = lambda s: {"id": s["id"], "type": "Scene", "label": s["label"]}  # noqa: E731
         rng = {"id": f"{SBASE}{name}/range/ablauf", "type": "Range", "label": lang("Ablauf", "Sequence"), "items": [ref(s) for s in scenes]}
         self.manifest(name, lang("Der Froschkönig – drei Bilder mit Ton", "Der Froschkönig – three scenes with sound"),
-                      lang("Drei Scenes in einem Manifest: Am Brunnen (Verfolger, Froschquaken), Im Schloss, Vorhang (Vorhangmusik). Ein Range listet sie als Menü.",
-                           "Three Scenes in one Manifest: Am Brunnen (follow spot, frogs), Im Schloss, Curtain (curtain music). A Range lists them as the menu."),
+                      lang("Drei Scenes in einem Manifest: Am Brunnen (Verfolger, Froschquaken), Im Schloss, Vorhang (Applaus). Ein Range listet sie als Menü.",
+                           "Three Scenes in one Manifest: Am Brunnen (follow spot, frogs), Im Schloss, Curtain (applause). A Range lists them as the menu."),
                       scenes, structures=[rng])
         self.rows.append(("A", f"{name}.json", "One Manifest, 3 Scenes + Range", "a menu (Range or Scene list) to go to Scene 2 and 3 and back", 0))
 
@@ -211,7 +207,7 @@ class Story:
             url = self.manifest(name, sc["label"], lang(f"Bild {n} von 3 der Folge «Der Froschkönig – drei Bilder mit Ton».", f"Scene {n} of 3 of the sequence «Der Froschkönig – three scenes with sound»."),
                                 [sc], partOf=[{"id": coll_url, "type": "Collection"}])
             items.append({"id": url, "type": "Manifest", "label": sc["label"]})
-            self.rows.append((f"B{n}", f"{name}.json", sc["label"]["en"][0], {1: "spot on the marionette, frogs croaking (after a click on the page)", 2: "castle backdrop, five props, marionette", 3: "closed red curtain inside the drapes, curtain music (13 s)"}[n], 0))
+            self.rows.append((f"B{n}", f"{name}.json", sc["label"]["en"][0], {1: "spot on the marionette, frogs croaking (after a click on the page)", 2: "castle backdrop, five props, marionette", 3: "closed red curtain inside the drapes, applause (59 s)"}[n], 0))
         coll = {"@context": CONTEXT, "id": coll_url, "type": "Collection",
                 "label": lang("Der Froschkönig – drei Bilder mit Ton", "Der Froschkönig – three scenes with sound"),
                 "summary": lang("Ein Manifest pro Bild; die Collection ist das Menü.", "One Manifest per scene; the Collection is the menu."),
@@ -240,15 +236,14 @@ class Story:
             "",
             "1. **Am Brunnen** (scene 1 of the play) with a follow spot on the marionette and the frog recording «Bigfrogs» (Asaguare, CC BY-NC-SA 3.0).",
             "2. **Im Schloss** (scene 2 of the play).",
-            "3. **Curtain**: the stage with its drapes and the red main curtain lowered, with the app's curtain music (Oda Klonk, «Ein Haus das klingt», 38–51 s, CC BY-NC-ND 3.0).",
+            "3. **Curtain**: the stage with its drapes and the red main curtain lowered, with applause (Amada44, «Sound Effects – Applause after a concert», Wikimedia Commons, CC0).",
             "",
             "Two packagings of the same three Scenes, each with a menu to go forward and back:",
             "",
             "- **A** – one Manifest with three Scenes; a Range «Ablauf» lists them (`froschkoenig-story.json`).",
             "- **B** – one Manifest per Scene, with `partOf` pointing to a Collection that lists them (`froschkoenig-story-collection.json`).",
             "",
-            "Audio is an `AmbientAudio` painting annotation on the Scene; the frogs loop (`timeMode: loop`), the curtain music is a",
-            "`SpecificResource` with a `FragmentSelector` `t=38,51` on the archive.org recording (the ND licence allows no cut copy).",
+            "Audio is an `AmbientAudio` painting annotation on the Scene; the frogs loop (`timeMode: loop`), the applause plays once.",
             "Browsers play sound only after a click on the page. The follow spot uses intensity 1.0, the schema's maximum, with the other",
             "lights dimmed, because the viewer tests (variants B·spot) showed the spot only faintly or not at all next to brighter lights.",
             "Generated with `build_story.py`; the matrix is read from `results.csv` (edit that file, then rerun the script).",
