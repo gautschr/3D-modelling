@@ -4,16 +4,16 @@ A,Kompakkt,no,test,2026-12-22,first Scene only
 A,Voyager,no,test,2026-12-22,first Scene only
 A,X_ITE,no,test,2026-12-22,first Scene only
 B,Aleph+UV,no,test,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
-B,Kompakkt,partly,test,2026-12-22,"dark red light, no spot"
-B,Voyager,partly,test,2026-12-22,"dark red light, no spot"
-B,X_ITE,partly,test,2026-12-22,"dark red light, no spot"
+B,Kompakkt,partly,test,2026-12-22,"dark red light, missing spot?"
+B,Voyager,partly,test,2026-12-22,"dark red light, missing spot?"
+B,X_ITE,partly,test,2026-12-22,"dark red light, missing spot?"
 B·C,Aleph+UV,partly,test,2026-12-22,opens the first Manifest
 B·C,Kompakkt,no,test,2026-12-22,rejects Collections - says not a IIIF Manifest
 B·C,Voyager,no,test,2026-12-22,Collections not read - failed to load document
 B·C,X_ITE,no,test,2026-12-22,rejects Collections - does not show anything
 C,Aleph+UV,no,test,2026-12-22,opens on neutral scene
 C,Kompakkt,no,test,2026-12-22,opens on neutral scene
-C,Voyager,yes,test,2026-12-22,opens on the Dramatic Scene
+C,Voyager,no,test,2026-12-22,stacks all four
 C,X_ITE,no,test,2026-12-22,opens on neutral scene
 D,Aleph+UV,yes,test,2026-12-22,first non-hidden camera
 D,Kompakkt,yes,test,2026-12-22,first non-hidden camera
@@ -21,7 +21,7 @@ D,Voyager,yes,test,2026-12-22,first non-hidden camera
 D,X_ITE,yes,test,2026-12-22,first non-hidden camera
 E,Aleph+UV,no,test,2026-12-22,lights ignored altogether
 E,Kompakkt,yes,test,2026-12-22,first light on
-E,Voyager,yes,test,2026-12-22,overbright - probably all lights on
+E,Voyager,partly,test,2026-12-22,overbright - probably all lights on
 E,X_ITE,yes,test,2026-12-22,first light on
 F,Aleph+UV,partly,test,2026-12-22,"comment → camera works; `action` never read, lights ignored"
 F,Kompakkt,partly,test,2026-12-22,"show/hide on lights; comment → camera, positions not correct?"
@@ -39,7 +39,7 @@ I,Aleph+UV,no,test,2026-12-22,"nothing visible - manifest cannot be loaded"
 I,Kompakkt,no,test,2026-12-22,"nothing visible"
 I,Voyager,no,test,2026-12-22,"nothing visible"
 I,X_ITE,no,test,2026-12-22,"nothing visible"
-I·ref,Aleph+UV,no,test,2026-12-22,"shows menu with scenes, clicking on them returns 404"
+I·ref,Aleph+UV,no,test,2026-12-22,"shows menu with scenes, clicking on them returns 404 (Scene IDs can't be opened)"
 I·ref,Kompakkt,no,test,2026-12-22,first Scene only; nesting not supported
 I·ref,Voyager,no,test,2026-12-22,"Scene 1 in dark red (Drama) light shown"
 I·ref,X_ITE,no,test,2026-12-22,first Scene only
