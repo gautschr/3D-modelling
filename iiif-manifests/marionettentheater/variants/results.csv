@@ -4,8 +4,8 @@ A,Kompakkt,no,test,2026-12-22,first Scene only
 A,Voyager,no,test,2026-12-22,first Scene only
 A,X_ITE,no,test,2026-12-22,first Scene only
 B,Aleph+UV,no,test,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
-B,Kompakkt,partly,test,2026-12-22,"dark red light, missing spot?"
-B,Voyager,partly,test,2026-12-22,"dark red light, missing spot?"
+B,Kompakkt,partly,test,2026-12-22,"dark red light, spot not strong enough to be visible"
+B,Voyager,partly,test,2026-12-22,"dark red light, spot not strong enough to be visible"
 B,X_ITE,partly,test,2026-12-22,"dark red light, missing spot?"
 B·C,Aleph+UV,partly,test,2026-12-22,opens the first Manifest
 B·C,Kompakkt,no,test,2026-12-22,rejects Collections - says not a IIIF Manifest
@@ -79,11 +79,11 @@ B·spot·pt,Aleph+UV,no,test,2026-12-22,no spot
 B·spot·pt,Kompakkt,no,test,2026-12-22,no spot
 B·spot·pt,Voyager,no,test,2026-12-22,no spot
 B·spot·pt,X_ITE,no,test,2026-12-22,no spot
-B·spot·solo,Aleph+UV,?,,,
-B·spot·solo,Kompakkt,?,,,
-B·spot·solo,Voyager,?,,,
-B·spot·solo,X_ITE,?,,,
-B·spot·50,Aleph+UV,?,,,
-B·spot·50,Kompakkt,?,,,
-B·spot·50,Voyager,?,,,
-B·spot·50,X_ITE,?,,,
+B·spot·solo,Aleph+UV,no,test,2026-12-22,no spot
+B·spot·solo,Kompakkt,yes,test,2026-12-22,very faint but visible
+B·spot·solo,Voyager,yes,test,2026-12-22,very faint but visible
+B·spot·solo,X_ITE,no,test,2026-12-22,no spot
+B·spot·50,Aleph+UV,no,test,2026-12-22,no spot
+B·spot·50,Kompakkt,yes,test,2026-12-22,spot visible
+B·spot·50,Voyager,yes,test,2026-12-22,spot visible
+B·spot·50,X_ITE,yes,test,2026-12-22,spot visible
