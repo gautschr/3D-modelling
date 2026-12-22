@@ -334,6 +334,29 @@ class Variants:
                      "a clear white circle of light on the marionette and the stage floor around it",
                      "no visible spot (compare B·spot vs B·spot·pt: only the point works = `lookAt` → Annotation not read)", cv=0)
 
+    def v02c_spot_solo(self):
+        """Re-check of B·spot: the follow spot alone (no other lights), aimed at a point; at intensity 1.0 (the schema's maximum) and at 50 (invalid on purpose)."""
+        for key, name, val in (("B·spot·solo", "v02c-spot-solo", 1.0), ("B·spot·50", "v02c-spot-50", 50.0)):
+            sid = self.sid(name)
+            annos = self.set_and_cast(sid)
+            annos.append(self.camera(sid, "zuschauer"))
+            spot = [a for a in self.lights(sid, "dramatisch") if a["id"].endswith("-followspot")][0]
+            spot["body"]["intensity"] = intensity(val)
+            spot["body"]["angle"] = 20.0
+            spot["body"]["lookAt"] = point(self.st.center_x, 0.2, 0.0)
+            annos.append(spot)
+            v = f"{val:g}"
+            invalid_de = " UNGÜLTIG mit Absicht: das Schema erlaubt höchstens 1.0." if val > 1 else ""
+            invalid_en = " INVALID on purpose: the schema allows at most 1.0." if val > 1 else ""
+            sc = self.scene(sid, lang(f"Nur Verfolger, Intensität {v}", f"Follow spot only, intensity {v}"), annos)
+            self.manifest(name, f"{key} – nur Verfolger", f"{key} – spot only",
+                          f"Nur der Verfolger, keine anderen Lichter; Intensität {v}, Kegel 2 × 20°, zielt auf einen Punkt bei der Marionette.{invalid_de}",
+                          f"The follow spot only, no other lights; intensity {v}, a 2 × 20° cone, aimed at a point at the marionette.{invalid_en}", [sc])
+            self.row(key, name, f"Spot only, intensity {v}" + (" (invalid)" if val > 1 else ""),
+                     f"one SpotLight, no other lights, intensity {v}" + (" (schema max is 1.0)" if val > 1 else "") + ", angle 20°, `lookAt` → PointSelector",
+                     "dark stage with a bright circle of light on the marionette",
+                     "all dark = SpotLight not rendered (or too weak); evenly lit = manifest lights ignored, viewer uses its own light", cv=0)
+
     def v04_hidden_cameras(self):
         """One Scene, three cameras; the first two are hidden, so the audience view must be the default."""
         name = "v04-hidden-cameras"
@@ -678,11 +701,12 @@ class Variants:
             "- The spec's light-switch example bundles several actions in an activating body of type `List`; the presentation-validator v4 schema rejects `List`.",
             "  F and M therefore use one activating annotation per acted-upon resource, all targeting the same comment (also allowed by the spec).",
             "- The spec does not say whether a `Choice` may hold Lights or Cameras (H, L); the schema accepts it.",
+            "- Light `intensity` with unit `relative` is capped at 1.0 by the schema; `v02c-spot-50.json` (B·spot·50) breaks this on purpose to test whether viewers scale it as a physical value. It is the only file in this folder that does not validate.",
         ]
         (self.out / "variants" / "README.md").write_text("\n".join(L) + "\n", "utf-8")
 
     def run(self):
-        for f in (self.v01_scenes, self.v02_manifest_per_setting, self.v03_start, self.v03b_start_morning, self.v02b_spot, self.v04_hidden_cameras, self.v05_hidden_lights, self.v06_activating,
+        for f in (self.v01_scenes, self.v02_manifest_per_setting, self.v03_start, self.v03b_start_morning, self.v02b_spot, self.v02c_spot_solo, self.v04_hidden_cameras, self.v05_hidden_lights, self.v06_activating,
                   self.v07_choice_backdrop, self.v08_choice_lights, self.v09_nested, self.v10_timed_scenes, self.v11_timed_lights, self.v12_choice_camera, self.v13_activating_backdrop, self.v14_content_state):
             f()
         self.readme()
