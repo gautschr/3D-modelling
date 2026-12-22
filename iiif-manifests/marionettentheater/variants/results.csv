@@ -1,31 +1,31 @@
 option,viewer,status,basis,date,note
-A,Aleph+UV,partly,code,2026-12-22,"first Scene only; others via `cv=`, no on-screen navigation, Ranges not shown"
+A,Aleph+UV,no,code,2026-12-22,first Scene only
 A,Kompakkt,no,code,2026-12-22,first Scene only
-A,Voyager,no,code,2026-12-22,all Scenes merged into one
+A,Voyager,no,code,2026-12-22,first Scene only
 A,X_ITE,no,code,2026-12-22,first Scene only
 B,Aleph+UV,no,code,2026-12-22,"geometry fine, but manifest lights are ignored (own environment light)"
-B,Kompakkt,yes,code,2026-12-22,
-B,Voyager,yes,code,2026-12-22,
-B,X_ITE,yes,code,2026-12-22,Ambient/Directional/Spot used
-B·C,Aleph+UV,partly,code,2026-12-22,opens the first Manifest; others only via `m=N`
-B·C,Kompakkt,no,code,2026-12-22,rejects Collections
-B·C,Voyager,no,code,2026-12-22,Collections not read
-B·C,X_ITE,no,code,2026-12-22,rejects Collections
-C,Aleph+UV,no,code,2026-12-22,`start` not read
-C,Kompakkt,no,code,2026-12-22,`start` not read
-C,Voyager,no,code,2026-12-22,`start` not read; Scenes merged
-C,X_ITE,no,code,2026-12-22,`start` not read
+B,Kompakkt,partly,code,2026-12-22,"dark red light, no spot"
+B,Voyager,partly,code,2026-12-22,"dark red light, no spot"
+B,X_ITE,partly,code,2026-12-22,"dark red light, no spot"
+B·C,Aleph+UV,partly,code,2026-12-22,opens the first Manifest
+B·C,Kompakkt,no,code,2026-12-22,rejects Collections - says not a IIIF Manifest
+B·C,Voyager,no,code,2026-12-22,Collections not read - failed to load document
+B·C,X_ITE,no,code,2026-12-22,rejects Collections - does not show anything
+C,Aleph+UV,no,code,2026-12-22,opens on neutral scene
+C,Kompakkt,no,code,2026-12-22,opens on neutral scene
+C,Voyager,yes,code,2026-12-22,opens on the Dramatic Scene
+C,X_ITE,no,code,2026-12-22,opens on neutral scene
 D,Aleph+UV,yes,code,2026-12-22,first non-hidden camera
 D,Kompakkt,yes,code,2026-12-22,first non-hidden camera
 D,Voyager,yes,code,2026-12-22,first non-hidden camera
-D,X_ITE,no,code,2026-12-22,manifest cameras not used as start view
+D,X_ITE,yes,code,2026-12-22,first non-hidden camera
 E,Aleph+UV,no,code,2026-12-22,lights ignored altogether
-E,Kompakkt,yes,code,2026-12-22,
-E,Voyager,yes,code,2026-12-22,
-E,X_ITE,no,code,2026-12-22,`hidden` ignored → all lights on
+E,Kompakkt,yes,code,2026-12-22,first light on
+E,Voyager,yes,code,2026-12-22,overbright - probably all lights on
+E,X_ITE,yes,code,2026-12-22,first light on
 F,Aleph+UV,partly,code,2026-12-22,"comment → camera works; `action` never read, lights ignored"
-F,Kompakkt,yes,code,2026-12-22,show/hide on lights; comment → camera
-F,Voyager,yes,code,2026-12-22,show/hide on lights; select camera via comment
+F,Kompakkt,partly,code,2026-12-22,show/hide on lights; comment → camera, positions not correct?
+F,Voyager,no,code,2026-12-22,comments shown - but only position changes when clicking, text not shown
 F,X_ITE,partly,code,2026-12-22,comment → camera only; `action` never read
 G,Aleph+UV,partly,code,2026-12-22,"first item only, no menu"
 G,Kompakkt,partly,code,2026-12-22,"first item only, no menu"
