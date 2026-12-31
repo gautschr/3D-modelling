@@ -1,0 +1,3909 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Mithraeum in the Baths of Mithras, Ostia – sunlight on 23 June 225 CE (summer solstice): the whole day in one Scene with a duration"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Simulation of the sunlight in the mithraeum of the Baths of Mithras in Ostia (I,XVII,2) on 23 June 225 CE, summer solstice. The building is shown in its present state with open skylights. The sun is a directional light placed according to its calculated position. As IIIF viewers do not cast shadows, the surfaces reached by direct sunlight were calculated by ray tracing and added as a separate 3D model. Weak point lights imitate the light reflected by these surfaces. The brightness is approximate. This manifest shows the day from 08:00 to 15:00 in one Scene with a duration of 60 seconds. It needs a viewer that supports timed Scenes (tested in Kompakkt, December 2026); other viewers may show the sunlit surfaces and lights of all times at once."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Date"
+        ]
+      },
+      "value": {
+        "en": [
+          "23 June 225 CE, summer solstice"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Latitude"
+        ]
+      },
+      "value": {
+        "en": [
+          "41.754° N"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Orientation"
+        ]
+      },
+      "value": {
+        "en": [
+          "161° (azimuth of the view towards the cult statue)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Title"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Description"
+        ]
+      },
+      "value": {
+        "en": [
+          "This 3D model shows the present state of the Mithraeum in the Baths of Mithras in Ostia with open skylights. It is used here to simulate the sunlight in the course of the year."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Course information"
+        ]
+      },
+      "value": {
+        "en": [
+          "The 3D model is used as an example in a class on 3D modeling for archaeologists taught at the University of Basel in the spring semester 2027. The focus of the class is more on the creation of paradata, metadata, and of a IIIF manifest according to the current recommendations of the IIIF 3D TSG group than on delivering a final 3D model of good quality. Another important aim of this course is to show students how they can deploy and view their 3D model."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object type"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikidata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.wikidata.org/wiki/Q1939738\">https://www.wikidata.org/wiki/Q1939738</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikipedia"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra\">https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Official website"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.ostiaantica.beniculturali.it/\">https://www.ostiaantica.beniculturali.it/</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location"
+        ]
+      },
+      "value": {
+        "en": [
+          "Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Detail"
+        ]
+      },
+      "value": {
+        "en": [
+          "Regio I, Insula XVII"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Geonames"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.geonames.org/8378691\">https://www.geonames.org/8378691</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Pleiades"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://pleiades.stoa.org/places/422995\">https://pleiades.stoa.org/places/422995</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Model Licence"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\">Attribution 4.0 International (CC BY)</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author ORCID"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://orcid.org/0000-0002-5470-8720\">https://orcid.org/0000-0002-5470-8720</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Used Software"
+        ]
+      },
+      "value": {
+        "en": [
+          "Blender 5.3.1"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy; Claude (AI assistant by Anthropic, Claude Code, model Opus 5.6)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel (Rita Gautschy); Anthropic (Claude)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creation Time Span"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-12-29 — 2026-12-31"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Paradata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://gautschr.github.io/3D-modelling/paradata/Paradata_mitreo_v5.pdf\">Paradata of the Mithraeum in the Baths of Mithras in Ostia</a>"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "Provided by Rita Gautschy"
+      ]
+    }
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/thumb.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Course of the sunlight, 08:00–15:00"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "23 June 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "08:00–15:00, one step of half an hour every 4 seconds"
+            ]
+          }
+        }
+      ],
+      "duration": 60.0,
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0800",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_0800.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 08:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0800/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=0,4"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0800",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-0800",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 37.5°, azimuth 90.4°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.107,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0800/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -22.4455,
+                    "y": 19.3683,
+                    "z": -16.1035,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=0,4"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0800",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-0800",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.231,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0800/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=0,4"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0830",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_0830.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 08:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0830/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=4,8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0830",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-0830",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 43.1°, azimuth 95.6°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.111,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0830/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -19.9096,
+                    "y": 21.5978,
+                    "z": -17.3351,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=4,8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0830",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-0830",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.265,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0830/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=4,8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0830",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-0830",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.055,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0830/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1117,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=4,8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0830",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-0830",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.049,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0830/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=4,8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0900",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_0900.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 09:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0900/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=8,12"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0900",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-0900",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 48.6°, azimuth 101.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.113,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0900/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -17.083,
+                    "y": 23.6137,
+                    "z": -18.265,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=8,12"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0900",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-0900",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.316,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0900/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=8,12"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0900",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-0900",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.153,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0900/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1017,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=8,12"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0900",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-0900",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.147,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0900/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=8,12"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0930",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_0930.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 09:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-0930/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=12,16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0930",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-0930",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 54.0°, azimuth 108.3°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.116,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-0930/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -14.0142,
+                    "y": 25.3815,
+                    "z": -18.8774,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=12,16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0930",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-0930",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.362,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-0930/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=12,16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0930",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-0930",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.255,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-0930/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1098,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=12,16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0930",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-0930",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.226,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-0930/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=12,16"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1000",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1000.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 10:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1000/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=16,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1000",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1000",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 59.2°, azimuth 116.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.117,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1000/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -10.7557,
+                    "y": 26.8712,
+                    "z": -19.1618,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=16,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1000",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1000",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.394,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1000/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=16,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1000",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1000",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.364,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1000/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.0941,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=16,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1000",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1000",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.236,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1000/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=16,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1030",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1030.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 10:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1030/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=20,24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1030",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1030",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 64.0°, azimuth 127.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.119,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1030/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -7.3632,
+                    "y": 28.0571,
+                    "z": -19.1133,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=20,24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1030",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1030",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.426,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1030/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=20,24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1030",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1030",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.469,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1030/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.052,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=20,24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1030",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1030",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.258,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1030/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=20,24"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1100",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1100.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 11:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1100/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=24,28"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1100",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1100",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 68.0°, azimuth 140.7°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.119,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1100/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -3.8947,
+                    "y": 28.919,
+                    "z": -18.7326,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=24,28"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1100",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1100",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.454,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1100/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=24,28"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1100",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1100",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.581,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1100/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.2698,
+                    "y": 1.0,
+                    "z": -3.099,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=24,28"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1100",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1100",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.262,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1100/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=24,28"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1130",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1130.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 11:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1130/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=28,32"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1130",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1130",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 70.9°, azimuth 158.6°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.12,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1130/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4096,
+                    "y": 29.4421,
+                    "z": -18.0265,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=28,32"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1130",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1130",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.463,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1130/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=28,32"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1130",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1130",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.615,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1130/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0611,
+                    "y": 1.0,
+                    "z": -3.1736,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=28,32"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1130",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1130",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.263,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1130/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0091,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=28,32"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1200",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1200.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1200/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=32,36"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1200",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1200",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 71.9°, azimuth 180.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.12,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1200/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 3.0324,
+                    "y": 29.6174,
+                    "z": -17.0069,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=32,36"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1200",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1200",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.48,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1200/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=32,36"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1200",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1200",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.639,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1200/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.3822,
+                    "y": 1.0,
+                    "z": -3.2629,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=32,36"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1200",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1200",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.318,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1200/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4277,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=32,36"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1230",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1230.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1230/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=36,40"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1230",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1230",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 70.9°, azimuth 201.4°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.12,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1230/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 6.3726,
+                    "y": 29.4421,
+                    "z": -15.6912,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=36,40"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1230",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1230",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.479,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1230/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=36,40"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1230",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1230",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.604,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1230/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.3708,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=36,40"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1230",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1230",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.381,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1230/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=36,40"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1300",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1300.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 13:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1300/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=40,44"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1300",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1300",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 68.0°, azimuth 219.3°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.119,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1300/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 9.5536,
+                    "y": 28.919,
+                    "z": -14.102,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=40,44"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1300",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1300",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.476,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1300/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=40,44"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1300",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1300",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.546,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1300/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.5251,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=40,44"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1300",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1300",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.447,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1300/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=40,44"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1330",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1330.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 13:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1330/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=44,48"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1330",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1330",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 64.0°, azimuth 233.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.119,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1330/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 12.5211,
+                    "y": 28.0571,
+                    "z": -12.2666,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=44,48"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1330",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1330",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.461,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1330/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=44,48"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1330",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1330",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.458,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1330/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.7014,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=44,48"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1330",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1330",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.444,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1330/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=44,48"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1400",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1400.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 14:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1400/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=48,52"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1400",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1400",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 59.2°, azimuth 243.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.117,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1400/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 15.2244,
+                    "y": 26.8712,
+                    "z": -10.2161,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=48,52"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1400",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1400",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.421,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1400/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=48,52"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1400",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1400",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.367,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1400/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.8706,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=48,52"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1400",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1400",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.369,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1400/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=48,52"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1430",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1430.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 14:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1430/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=52,56"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1430",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1430",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 54.0°, azimuth 251.7°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.116,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1430/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 17.6171,
+                    "y": 25.3815,
+                    "z": -7.9859,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=52,56"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1430",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1430",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.374,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1430/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=52,56"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1430",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1430",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.27,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1430/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -4.0714,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=52,56"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1430",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1430",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.272,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1430/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=52,56"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1500",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_06-23-summer-solstice_1500.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 15:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sunlit-1500/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=56,60"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1500",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sun-1500",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 48.6°, azimuth 258.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.113,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sun-1500/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 19.6583,
+                    "y": 23.6137,
+                    "z": -5.614,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=56,60"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1500",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/sky-1500",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.328,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/sky-1500/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=56,60"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1500",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-central-1500",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.178,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-central-1500/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -4.3114,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=56,60"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1500",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/reflected-statue-1500",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.18,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1/anno/reflected-statue-1500/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice-timed/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4,
+                    "refinedBy": {
+                      "type": "FragmentSelector",
+                      "value": "t=56,60"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
