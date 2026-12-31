@@ -9,7 +9,7 @@
   },
   "summary": {
     "en": [
-      "Simulation of the sunlight in the mithraeum of the Baths of Mithras in Ostia (I,XVII,2) on 23 June 225 CE, summer solstice. The building is shown in its present state with open skylights. The sun is a directional light placed according to its calculated position. As IIIF viewers do not cast shadows, the surfaces reached by direct sunlight were calculated by ray tracing and added as a separate 3D model."
+      "Simulation of the sunlight in the mithraeum of the Baths of Mithras in Ostia (I,XVII,2) on 23 June 225 CE, summer solstice. The building is shown in its present state with open skylights. The sun is a directional light placed according to its calculated position. As IIIF viewers do not cast shadows, the surfaces reached by direct sunlight were calculated by ray tracing and added as a separate 3D model. Weak point lights imitate the light reflected by these surfaces. The brightness is approximate."
     ]
   },
   "metadata": [
@@ -1011,7 +1011,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.12,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -1060,7 +1060,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.48,
                   "unit": "relative"
                 }
               },
@@ -1077,6 +1077,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.639,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.3822,
+                    "y": 1.0,
+                    "z": -3.2629
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.318,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4277,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -1298,7 +1384,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.12,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -1347,7 +1433,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.48,
                   "unit": "relative"
                 }
               },
@@ -1364,6 +1450,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.639,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.3822,
+                    "y": 1.0,
+                    "z": -3.2629
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.318,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4277,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -1585,7 +1757,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.107,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -1634,7 +1806,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.231,
                   "unit": "relative"
                 }
               },
@@ -1872,7 +2044,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.111,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -1921,7 +2093,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.265,
                   "unit": "relative"
                 }
               },
@@ -1938,6 +2110,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.055,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1117
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.049,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -2159,7 +2417,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.113,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -2208,7 +2466,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.316,
                   "unit": "relative"
                 }
               },
@@ -2225,6 +2483,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.153,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1017
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.147,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -2446,7 +2790,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.116,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -2495,7 +2839,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.362,
                   "unit": "relative"
                 }
               },
@@ -2512,6 +2856,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.255,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.1098
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.226,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -2733,7 +3163,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.117,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -2782,7 +3212,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.394,
                   "unit": "relative"
                 }
               },
@@ -2799,6 +3229,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.364,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.0941
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.236,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -3020,7 +3536,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.119,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -3069,7 +3585,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.426,
                   "unit": "relative"
                 }
               },
@@ -3086,6 +3602,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.469,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -3.052
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.258,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -3307,7 +3909,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.119,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -3356,7 +3958,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.454,
                   "unit": "relative"
                 }
               },
@@ -3373,6 +3975,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.581,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.2698,
+                    "y": 1.0,
+                    "z": -3.099
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.262,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.3,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -3594,7 +4282,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.12,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -3643,7 +4331,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.463,
                   "unit": "relative"
                 }
               },
@@ -3660,6 +4348,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.615,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0611,
+                    "y": 1.0,
+                    "z": -3.1736
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.263,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.0091,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -3881,7 +4655,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.12,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -3930,7 +4704,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.48,
                   "unit": "relative"
                 }
               },
@@ -3947,6 +4721,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.639,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.3822,
+                    "y": 1.0,
+                    "z": -3.2629
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.318,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.4277,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -4168,7 +5028,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.12,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -4217,7 +5077,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.479,
                   "unit": "relative"
                 }
               },
@@ -4234,6 +5094,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.604,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.3708
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.381,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -4455,7 +5401,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.119,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -4504,7 +5450,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.476,
                   "unit": "relative"
                 }
               },
@@ -4521,6 +5467,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.546,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.5251
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.447,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -4742,7 +5774,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.119,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -4791,7 +5823,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.461,
                   "unit": "relative"
                 }
               },
@@ -4808,6 +5840,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.458,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.7014
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.444,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -5029,7 +6147,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.117,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -5078,7 +6196,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.421,
                   "unit": "relative"
                 }
               },
@@ -5095,6 +6213,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.367,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -3.8706
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.369,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -5316,7 +6520,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.116,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -5365,7 +6569,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.374,
                   "unit": "relative"
                 }
               },
@@ -5382,6 +6586,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.27,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -4.0714
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.272,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
@@ -5603,7 +6893,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.2,
+                  "quantityValue": 0.113,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -5652,7 +6942,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.6,
+                  "quantityValue": 0.328,
                   "unit": "relative"
                 }
               },
@@ -5669,6 +6959,92 @@
                     "x": 0.0,
                     "y": 0.0,
                     "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/anno/reflected-central",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, central skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/light/reflected-central",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, central skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.178,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/anno/reflected-central/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -4.3114
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/anno/reflected-statue",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Reflected light, statue skylight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/light/reflected-statue",
+                "type": "PointLight",
+                "label": {
+                  "en": [
+                    "Reflected light, statue skylight"
+                  ]
+                },
+                "color": "#FFE2BC",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.18,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18/anno/reflected-statue/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/06-23-summer-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.45,
+                    "y": 1.0,
+                    "z": -6.4
                   }
                 ]
               }
