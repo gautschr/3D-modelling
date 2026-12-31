@@ -1,0 +1,5681 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Mithraeum in the Baths of Mithras, Ostia – sunlight on 21 December 225 CE (winter solstice)"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Simulation of the sunlight in the mithraeum of the Baths of Mithras in Ostia (I,XVII,2) on 21 December 225 CE, winter solstice. The building is shown in its present state with open skylights. The sun is a directional light placed according to its calculated position. As IIIF viewers do not cast shadows, the surfaces reached by direct sunlight were calculated by ray tracing and added as a separate 3D model. Weak point lights imitate the light reflected by these surfaces. The brightness is approximate."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Date"
+        ]
+      },
+      "value": {
+        "en": [
+          "21 December 225 CE, winter solstice"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Latitude"
+        ]
+      },
+      "value": {
+        "en": [
+          "41.754° N"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Orientation"
+        ]
+      },
+      "value": {
+        "en": [
+          "161° (azimuth of the view towards the cult statue)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Title"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Description"
+        ]
+      },
+      "value": {
+        "en": [
+          "This 3D model shows the present state of the Mithraeum in the Baths of Mithras in Ostia with open skylights. It is used here to simulate the sunlight in the course of the year."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Course information"
+        ]
+      },
+      "value": {
+        "en": [
+          "The 3D model is used as an example in a class on 3D modeling for archaeologists taught at the University of Basel in the spring semester 2027. The focus of the class is more on the creation of paradata, metadata, and of a IIIF manifest according to the current recommendations of the IIIF 3D TSG group than on delivering a final 3D model of good quality. Another important aim of this course is to show students how they can deploy and view their 3D model."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object type"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikidata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.wikidata.org/wiki/Q1939738\">https://www.wikidata.org/wiki/Q1939738</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikipedia"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra\">https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Official website"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.ostiaantica.beniculturali.it/\">https://www.ostiaantica.beniculturali.it/</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location"
+        ]
+      },
+      "value": {
+        "en": [
+          "Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Detail"
+        ]
+      },
+      "value": {
+        "en": [
+          "Regio I, Insula XVII"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Geonames"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.geonames.org/8378691\">https://www.geonames.org/8378691</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Pleiades"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://pleiades.stoa.org/places/422995\">https://pleiades.stoa.org/places/422995</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Model Licence"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\">Attribution 4.0 International (CC BY)</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author ORCID"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://orcid.org/0000-0002-5470-8720\">https://orcid.org/0000-0002-5470-8720</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Used Software"
+        ]
+      },
+      "value": {
+        "en": [
+          "Blender 5.3.1"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy; Claude (AI assistant by Anthropic, Claude Code, model Opus 5.6)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel (Rita Gautschy); Anthropic (Claude)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creation Time Span"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-12-29 — 2026-12-31"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Paradata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://gautschr.github.io/3D-modelling/paradata/Paradata_mitreo_v5.pdf\">Paradata of the Mithraeum in the Baths of Mithras in Ostia</a>"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "Provided by Rita Gautschy"
+      ]
+    }
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/thumb.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "structures": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/range/1",
+      "type": "Range",
+      "label": {
+        "en": [
+          "Approach"
+        ]
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "Exterior view – 12:00"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "View from the entrance – 12:00"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "Approaching the cult statue – 12:00"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/range/2",
+      "type": "Range",
+      "label": {
+        "en": [
+          "Course of the sunlight"
+        ]
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "08:00 – sun altitude 4.3°, azimuth 127.3°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "08:30 – sun altitude 8.5°, azimuth 132.7°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "09:00 – sun altitude 12.5°, azimuth 138.4°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "09:30 – sun altitude 15.9°, azimuth 144.6°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "10:00 – sun altitude 18.9°, azimuth 151.0°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "10:30 – sun altitude 21.3°, azimuth 157.9°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "11:00 – sun altitude 23.1°, azimuth 165.1°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "11:30 – sun altitude 24.2°, azimuth 172.5°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "12:00 – sun altitude 24.6°, azimuth 180.0°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "12:30 – sun altitude 24.2°, azimuth 187.5°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "13:00 – sun altitude 23.1°, azimuth 194.9°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "13:30 – sun altitude 21.3°, azimuth 202.1°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "14:00 – sun altitude 18.9°, azimuth 209.0°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "14:30 – sun altitude 15.9°, azimuth 215.4°"
+            ]
+          }
+        },
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+          "type": "Scene",
+          "label": {
+            "en": [
+              "15:00 – sun altitude 12.5°, azimuth 221.6°"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Exterior view – 12:00"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "12:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.6°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "180.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#B9C7D3",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1200.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Exterior view"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Exterior view"
+                  ]
+                },
+                "fieldOfView": 36,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.3,
+                  "y": 0.6,
+                  "z": 0.9
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 12.5,
+                    "y": 12.5,
+                    "z": 18.5
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.6°, azimuth 180.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.765,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 8.8819,
+                    "y": 13.5794,
+                    "z": -33.9949
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.529,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "View from the entrance – 12:00"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "12:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.6°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "180.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1200.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "View from the entrance"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "View from the entrance"
+                  ]
+                },
+                "fieldOfView": 45,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 1.0,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.3,
+                    "y": 1.5,
+                    "z": 8.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.6°, azimuth 180.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.092,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 8.8819,
+                    "y": 13.5794,
+                    "z": -33.9949
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.191,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/2",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "Approaching the cult statue – 12:00"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "12:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.6°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "180.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1200.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Approaching the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Approaching the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 1.05,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.4,
+                    "z": -4.3
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.6°, azimuth 180.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.092,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 8.8819,
+                    "y": 13.5794,
+                    "z": -33.9949
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.191,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/3",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "08:00 – sun altitude 4.3°, azimuth 127.3°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "08:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "4.3°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "127.3°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_0800.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 08:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 4.3°, azimuth 127.3°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.014,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -16.5963,
+                    "y": 3.3302,
+                    "z": -33.0916
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.081,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/4",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "08:30 – sun altitude 8.5°, azimuth 132.7°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "08:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "8.5°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "132.7°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_0830.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 08:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 8.5°, azimuth 132.7°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.041,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -14.0603,
+                    "y": 5.5596,
+                    "z": -34.3232
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.114,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/5",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "09:00 – sun altitude 12.5°, azimuth 138.4°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "09:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "12.5°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "138.4°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_0900.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 09:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 12.5°, azimuth 138.4°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.06,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -11.2337,
+                    "y": 7.5756,
+                    "z": -35.2531
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.137,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/6",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "09:30 – sun altitude 15.9°, azimuth 144.6°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "09:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "15.9°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "144.6°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_0930.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 09:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 15.9°, azimuth 144.6°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.072,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -8.1649,
+                    "y": 9.3435,
+                    "z": -35.8655
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.155,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/7",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "10:00 – sun altitude 18.9°, azimuth 151.0°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "10:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "18.9°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "151.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1000.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 10:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 18.9°, azimuth 151.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.08,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -4.9063,
+                    "y": 10.8331,
+                    "z": -36.1498
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.168,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/8",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "10:30 – sun altitude 21.3°, azimuth 157.9°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "10:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "21.3°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "157.9°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1030.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 10:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 21.3°, azimuth 157.9°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.086,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -1.5138,
+                    "y": 12.019,
+                    "z": -36.1013
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.178,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/9",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "11:00 – sun altitude 23.1°, azimuth 165.1°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "11:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "23.1°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "165.1°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1100.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 11:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 23.1°, azimuth 165.1°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.089,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 1.9547,
+                    "y": 12.8809,
+                    "z": -35.7207
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.185,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/10",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "11:30 – sun altitude 24.2°, azimuth 172.5°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "11:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.2°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "172.5°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1130.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 11:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.2°, azimuth 172.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.091,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 5.4398,
+                    "y": 13.404,
+                    "z": -35.0145
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.189,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/11",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "12:00 – sun altitude 24.6°, azimuth 180.0°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "12:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.6°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "180.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1200.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.6°, azimuth 180.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.092,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 8.8819,
+                    "y": 13.5794,
+                    "z": -33.9949
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.191,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/12",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "12:30 – sun altitude 24.2°, azimuth 187.5°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "12:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.2°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "187.5°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1230.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 12:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.2°, azimuth 187.5°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.091,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 12.222,
+                    "y": 13.404,
+                    "z": -32.6792
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.189,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/13",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "13:00 – sun altitude 23.1°, azimuth 194.9°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "13:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "23.1°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "194.9°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1300.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 13:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 23.1°, azimuth 194.9°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.089,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 15.4031,
+                    "y": 12.8809,
+                    "z": -31.0901
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.185,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/14",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "13:30 – sun altitude 21.3°, azimuth 202.1°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "13:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "21.3°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "202.1°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1330.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 13:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 21.3°, azimuth 202.1°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.086,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 18.3706,
+                    "y": 12.019,
+                    "z": -29.2546
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.178,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/15",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "14:00 – sun altitude 18.9°, azimuth 209.0°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "14:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "18.9°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "209.0°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1400.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 14:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 18.9°, azimuth 209.0°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.08,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 21.0739,
+                    "y": 10.8331,
+                    "z": -27.2041
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.168,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/16",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "14:30 – sun altitude 15.9°, azimuth 215.4°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "14:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "15.9°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "215.4°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1430.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 14:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 15.9°, azimuth 215.4°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.072,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 23.4666,
+                    "y": 9.3435,
+                    "z": -24.9739
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.155,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/17",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "15:00 – sun altitude 12.5°, azimuth 221.6°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "21 December 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "15:00"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "12.5°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "221.6°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_12-21-winter-solstice_1500.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 15:00"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 12.5°, azimuth 221.6°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.06,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 25.5079,
+                    "y": 7.5756,
+                    "z": -22.6019
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.137,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/12-21-winter-solstice/scene/18",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

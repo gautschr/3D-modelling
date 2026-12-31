@@ -623,7 +623,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.48,
+                  "quantityValue": 0.479,
                   "unit": "relative"
                 }
               },
@@ -666,7 +666,7 @@
                 "color": "#FFE2BC",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.605,
+                  "quantityValue": 0.604,
                   "unit": "relative"
                 }
               },
@@ -709,7 +709,7 @@
                 "color": "#FFE2BC",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.382,
+                  "quantityValue": 0.381,
                   "unit": "relative"
                 }
               },

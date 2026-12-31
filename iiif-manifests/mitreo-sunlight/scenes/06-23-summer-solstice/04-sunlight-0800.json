@@ -574,7 +574,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.12,
+                  "quantityValue": 0.107,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -623,7 +623,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.48,
+                  "quantityValue": 0.231,
                   "unit": "relative"
                 }
               },

@@ -574,7 +574,7 @@
                 "color": "#FFF5E1",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.12,
+                  "quantityValue": 0.116,
                   "unit": "relative"
                 },
                 "lookAt": {
@@ -623,7 +623,7 @@
                 "color": "#FFFFFF",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.48,
+                  "quantityValue": 0.362,
                   "unit": "relative"
                 }
               },
@@ -666,7 +666,7 @@
                 "color": "#FFE2BC",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.265,
+                  "quantityValue": 0.255,
                   "unit": "relative"
                 }
               },
@@ -709,7 +709,7 @@
                 "color": "#FFE2BC",
                 "intensity": {
                   "type": "Quantity",
-                  "quantityValue": 0.235,
+                  "quantityValue": 0.226,
                   "unit": "relative"
                 }
               },

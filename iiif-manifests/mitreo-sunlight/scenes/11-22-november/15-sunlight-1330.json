@@ -1,0 +1,652 @@
+{
+  "@context": "http://iiif.io/api/presentation/4/context.json",
+  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Mithraeum in the Baths of Mithras, Ostia – sunlight on 22 November 225 CE: 13:30 – sun altitude 24.5°, azimuth 203.2°"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Simulation of the sunlight in the mithraeum of the Baths of Mithras in Ostia (I,XVII,2) on 22 November 225 CE. The building is shown in its present state with open skylights. The sun is a directional light placed according to its calculated position. As IIIF viewers do not cast shadows, the surfaces reached by direct sunlight were calculated by ray tracing and added as a separate 3D model. Weak point lights imitate the light reflected by these surfaces. The brightness is approximate."
+    ]
+  },
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "True solar time"
+        ]
+      },
+      "value": {
+        "en": [
+          "13:30"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Solar altitude"
+        ]
+      },
+      "value": {
+        "en": [
+          "24.5°"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Solar azimuth"
+        ]
+      },
+      "value": {
+        "en": [
+          "203.2°"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Date"
+        ]
+      },
+      "value": {
+        "en": [
+          "22 November 225 CE"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Latitude"
+        ]
+      },
+      "value": {
+        "en": [
+          "41.754° N"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Orientation"
+        ]
+      },
+      "value": {
+        "en": [
+          "161° (azimuth of the view towards the cult statue)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Title"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Description"
+        ]
+      },
+      "value": {
+        "en": [
+          "This 3D model shows the present state of the Mithraeum in the Baths of Mithras in Ostia with open skylights. It is used here to simulate the sunlight in the course of the year."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Course information"
+        ]
+      },
+      "value": {
+        "en": [
+          "The 3D model is used as an example in a class on 3D modeling for archaeologists taught at the University of Basel in the spring semester 2027. The focus of the class is more on the creation of paradata, metadata, and of a IIIF manifest according to the current recommendations of the IIIF 3D TSG group than on delivering a final 3D model of good quality. Another important aim of this course is to show students how they can deploy and view their 3D model."
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum in the Baths of Mithras in Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Object type"
+        ]
+      },
+      "value": {
+        "en": [
+          "Mithraeum"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikidata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.wikidata.org/wiki/Q1939738\">https://www.wikidata.org/wiki/Q1939738</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Wikipedia"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra\">https://it.wikipedia.org/wiki/Mitreo_delle_Terme_del_Mitra</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Official website"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.ostiaantica.beniculturali.it/\">https://www.ostiaantica.beniculturali.it/</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location"
+        ]
+      },
+      "value": {
+        "en": [
+          "Ostia"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Detail"
+        ]
+      },
+      "value": {
+        "en": [
+          "Regio I, Insula XVII"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Geonames"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://www.geonames.org/8378691\">https://www.geonames.org/8378691</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Location Pleiades"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://pleiades.stoa.org/places/422995\">https://pleiades.stoa.org/places/422995</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Model Licence"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\">Attribution 4.0 International (CC BY)</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Author ORCID"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://orcid.org/0000-0002-5470-8720\">https://orcid.org/0000-0002-5470-8720</a>"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Used Software"
+        ]
+      },
+      "value": {
+        "en": [
+          "Blender 5.3.1"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Name"
+        ]
+      },
+      "value": {
+        "en": [
+          "Rita Gautschy; Claude (AI assistant by Anthropic, Claude Code, model Opus 5.6)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creator Affiliation"
+        ]
+      },
+      "value": {
+        "en": [
+          "University of Basel (Rita Gautschy); Anthropic (Claude)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Creation Time Span"
+        ]
+      },
+      "value": {
+        "en": [
+          "2026-12-29 — 2026-12-31"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Paradata"
+        ]
+      },
+      "value": {
+        "en": [
+          "<a href=\"https://gautschr.github.io/3D-modelling/paradata/Paradata_mitreo_v5.pdf\">Paradata of the Mithraeum in the Baths of Mithras in Ostia</a>"
+        ]
+      }
+    }
+  ],
+  "rights": "http://creativecommons.org/licenses/by/4.0/",
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Attribution"
+      ]
+    },
+    "value": {
+      "en": [
+        "Provided by Rita Gautschy"
+      ]
+    }
+  },
+  "thumbnail": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/thumb.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+      "type": "Scene",
+      "label": {
+        "en": [
+          "13:30 – sun altitude 24.5°, azimuth 203.2°"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "en": [
+              "Date"
+            ]
+          },
+          "value": {
+            "en": [
+              "22 November 225 CE"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "True solar time"
+            ]
+          },
+          "value": {
+            "en": [
+              "13:30"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar altitude"
+            ]
+          },
+          "value": {
+            "en": [
+              "24.5°"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": [
+              "Solar azimuth"
+            ]
+          },
+          "value": {
+            "en": [
+              "203.2°"
+            ]
+          }
+        }
+      ],
+      "backgroundColor": "#000000",
+      "spatialScale": {
+        "type": "Quantity",
+        "quantityValue": 1.0,
+        "unit": "m"
+      },
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/page/1",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/model",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Mithraeum"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/mithraeum.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Mithraeum in the Baths of Mithras"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/model/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sunlit",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Surfaces in direct sunlight"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/models/sunlit_01-19-january_1330.glb",
+                "type": "Model",
+                "label": {
+                  "en": [
+                    "Surfaces in direct sunlight at 13:30"
+                  ]
+                },
+                "format": "model/gltf-binary"
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sunlit/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/camera",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sunlight, view towards the cult statue"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/camera",
+                "type": "PerspectiveCamera",
+                "label": {
+                  "en": [
+                    "Sunlight, view towards the cult statue"
+                  ]
+                },
+                "fieldOfView": 41.11,
+                "near": 0.05,
+                "far": 200.0,
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": -0.1,
+                  "y": 0.8395,
+                  "z": -7.4
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/camera/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": -0.1,
+                    "y": 1.5,
+                    "z": 2.6
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sun",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Sun"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/light/sun",
+                "type": "DirectionalLight",
+                "label": {
+                  "en": [
+                    "Sun (altitude 24.5°, azimuth 203.2°)"
+                  ]
+                },
+                "color": "#FFF5E1",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.092,
+                  "unit": "relative"
+                },
+                "lookAt": {
+                  "type": "PointSelector",
+                  "x": 0.0,
+                  "y": 1.1,
+                  "z": -8.2
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sun/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 18.3453,
+                    "y": 13.5424,
+                    "z": -28.4148
+                  }
+                ]
+              }
+            },
+            {
+              "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sky",
+              "type": "Annotation",
+              "motivation": [
+                "painting"
+              ],
+              "label": {
+                "en": [
+                  "Diffuse light"
+                ]
+              },
+              "body": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/light/sky",
+                "type": "AmbientLight",
+                "label": {
+                  "en": [
+                    "Diffuse light"
+                  ]
+                },
+                "color": "#FFFFFF",
+                "intensity": {
+                  "type": "Quantity",
+                  "quantityValue": 0.19,
+                  "unit": "relative"
+                }
+              },
+              "target": {
+                "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1/anno/sky/target",
+                "type": "SpecificResource",
+                "source": {
+                  "id": "https://raw.githubusercontent.com/gautschr/3D-modelling/main/iiif-manifests/mitreo-sunlight/scenes/11-22-november/15-sunlight-1330/scene/1",
+                  "type": "Scene"
+                },
+                "selector": [
+                  {
+                    "type": "PointSelector",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
