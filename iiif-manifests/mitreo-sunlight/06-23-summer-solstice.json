@@ -69,7 +69,7 @@
       },
       "value": {
         "en": [
-          "This 3D model shows the present state of the Mithraeum in the Baths of Mithras in Ostia with open skylights. It is used here to simulate the sunlight in the course of the year. It is intended for teaching purposes."
+          "This 3D model shows the present state of the Mithraeum in the Baths of Mithras in Ostia with open skylights. It is used here to simulate the sunlight in the course of the year."
         ]
       }
     },
@@ -81,7 +81,7 @@
       },
       "value": {
         "en": [
-          "The first version of the 3D model was created during a class on 3D modeling for archaeologists taught at the University of Basel in the spring semester 2025. A very limited amount of time was spent to build this first version to illustrate what is possible for beginners without any prior knowledge of the software Blender. The focus of the class was more on the creation of paradata, metadata, and of a IIIF manifest according to the current recommendations of the IIIF 3D TSG group than on delivering a final 3D model of good quality. Another important aim of this course was to show students how they can deploy and view their 3D model. The model shown here is the revised version of December 2026."
+          "The 3D model is used as an example in a class on 3D modeling for archaeologists taught at the University of Basel in the spring semester 2027. The focus of the class is more on the creation of paradata, metadata, and of a IIIF manifest according to the current recommendations of the IIIF 3D TSG group than on delivering a final 3D model of good quality. Another important aim of this course is to show students how they can deploy and view their 3D model."
         ]
       }
     },
@@ -261,7 +261,7 @@
       },
       "value": {
         "en": [
-          "Rita Gautschy"
+          "Rita Gautschy; Claude (AI assistant by Anthropic, Claude Code, model Opus 5.6)"
         ]
       }
     },
@@ -273,7 +273,7 @@
       },
       "value": {
         "en": [
-          "University of Basel"
+          "University of Basel (Rita Gautschy); Anthropic (Claude)"
         ]
       }
     },
@@ -297,7 +297,7 @@
       },
       "value": {
         "en": [
-          "<a href=\"https://gautschr.github.io/3D-modelling/paradata/Paradata_mitreo.pdf\">Paradata of the Mithraeum in the Baths of Mithras in Ostia</a>"
+          "<a href=\"https://gautschr.github.io/3D-modelling/paradata/Paradata_mitreo_v5.pdf\">Paradata of the Mithraeum in the Baths of Mithras in Ostia</a>"
         ]
       }
     }
